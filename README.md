@@ -1,0 +1,34 @@
+# cashpw.com
+
+Personal website and digital garden published at `https://cashpw.com`, built with [Hugo](https://gohugo.io/) (`0.167.0`) and the plain-CSS [hugo-tufte](https://github.com/cashpw/hugo-tufte) theme.
+
+Favicon links provided by [cashpw/favicon-links](https://github.com/cashpw/favicon-links).
+
+## Quickstart
+
+```bash
+# Clone with the theme submodule (or initialize an existing clone)
+git submodule update --init --recursive
+
+# Preview locally (serves at http://localhost:1313/)
+hugo server -D
+
+# Strict production build check (matches CI)
+hugo --gc --minify --panicOnWarning --destination /tmp/cashpw-verify && rm -rf /tmp/cashpw-verify
+```
+
+## Repository Layout
+
+| Path | Ownership | Purpose |
+| :--- | :--- | :--- |
+| `content/_index.md` | Hand-maintained | Home page prose and recommended post links (`relref`). |
+| `config.yml`, `layouts/` | Hand-maintained | Site configuration and partial overrides (`layouts/partials/toc.html`). |
+| `static/` (7 root icons/manifest) | Hand-maintained | Favicons, touch icons, and `site.webmanifest`. |
+| `content/posts/*.md`, `static/ox-hugo/` | Generated | Exported from `:public:` Org notes by `cashpw-blog` (`~/proj/dotfiles/scripts/blog-export`). |
+| `themes/hugo-tufte/` | Submodule | Plain-CSS Tufte Hugo theme (`github.com/cashpw/hugo-tufte`). |
+| `.github/workflows/gh-pages.yml` | Hand-maintained | Builds with Hugo `0.167.0` and deploys `main` to GitHub Pages. |
+
+## Documentation
+
+-   [AGENTS.md](AGENTS.md): Repo boundaries, submodule push order, and build verification.
+-   `~/proj/dotfiles/config/doom/docs/publishing.md`: Full end-to-end authoring, export (`SPC m m b` and CLI), preview, and deploy runbook.

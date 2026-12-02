@@ -1,6 +1,0 @@
-:PROPERTIES:
-:LAST_MODIFIED: [2025-12-11 Thu 16:42]
-:END:
-#+title: Readme
-
-My personal website and blog. Favicon links provided by [[https://github.com/cashpw/favicon-links][cashpw/favicon-links]].
