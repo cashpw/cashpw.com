@@ -20,7 +20,7 @@ slug = "19124270-bb87-450d-8726-fe6aae18716f"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“Explicit Knowledge.” 2022. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=Explicit_knowledge&oldid=1113170575">https://en.wikipedia.org/w/index.php?title=Explicit_knowledge&#38;oldid=1113170575</a>.</div>
 </div>
 

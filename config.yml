@@ -1,7 +1,10 @@
-baseURL: http://cashpw.com/
+baseURL: https://cashpw.com/
 enableEmoji: true
 enableRobotsTXT: true
-languageCode: en-us
+locale: en-us
+disableKinds:
+  - taxonomy
+  - term
 theme: hugo-tufte
 title: Cash Prokop-Weaver
 #
@@ -13,15 +16,12 @@ outputs:
   home:
     - HTML
     - RSS
-    - JSON
 params:
   # hugo-tufte
   # showPoweredBy: true
-  alwaysShowToc: true
   showPostsOnHome: "list"
   hideAuthor: true
   mainSections: ["posts"]
-  includeMathWhenNeeded: true
   toc: true
   hideTags: true
 

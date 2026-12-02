@@ -2,7 +2,7 @@
 title = "Recognition-primed decision"
 author = ["Cash Prokop-Weaver"]
 date = 2023-06-30T19:44:00-07:00
-lastmod = 2026-01-10T23:32:00-08:00
+lastmod = 2026-09-17T14:11:00-07:00
 draft = false
 slug = "4a42aa6f-413f-4144-86df-5c0f0b174777"
 +++
@@ -11,7 +11,7 @@ slug = "4a42aa6f-413f-4144-86df-5c0f0b174777"
 >
 > (<a href="#citeproc_bib_item_2">“Recognition-Primed Decision” 2023</a>)
 
-In general, it's a pattern-matching exercise (see [Cedric Chin | Expertise Is 'Just' Pattern Matching]({{< relref "chinExpertiseJustPatternMatching2020.md" >}})): recognize the situation at hand and choose the best already-known course of action. This presupposes that you (1) can recognize the situation and (2) know the right course of action. If either supposition is false, then refer to the flow chart (<a href="#citeproc_bib_item_1">Chin 2020</a>):
+Expertise, making consistently good and correct decisions, is in general a pattern-matching exercise (see [Cedric Chin | Expertise Is 'Just' Pattern Matching]({{< relref "chinExpertiseJustPatternMatching2020.md" >}})): recognize the situation at hand and choose the best already-known course of action. This presupposes that you (1) can recognize the situation and (2) know the right course of action. If either supposition is false, then refer to the flow chart (<a href="#citeproc_bib_item_1">Chin 2020</a>):
 
 {{< figure src="/ox-hugo/2023-07-30_06-27-34_Paper.Commonplace.41.png" class="fullwidth" >}}
 
@@ -106,7 +106,7 @@ In general, it's a pattern-matching exercise (see [Cedric Chin | Expertise Is 'J
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Chin, Cedric. 2020. “Copying Better: How To Acquire The Tacit Knowledge of Experts.” Commoncog. June 16, 2020. <a href="https://commoncog.com/how-to-learn-tacit-knowledge/">https://commoncog.com/how-to-learn-tacit-knowledge/</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_2"></a>“Recognition-Primed Decision.” 2023. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=Recognition-primed_decision&oldid=1156555680">https://en.wikipedia.org/w/index.php?title=Recognition-primed_decision&#38;oldid=1156555680</a>.</div>
 </div>

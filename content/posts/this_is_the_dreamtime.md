@@ -2,14 +2,14 @@
 title = "Dreamtime"
 author = ["Cash Prokop-Weaver"]
 date = 2022-09-26T19:22:00-07:00
-lastmod = 2026-01-10T12:08:00-08:00
+lastmod = 2026-07-23T21:36:00-07:00
 draft = false
 slug = "4d1a0eba-1f0f-4634-b574-6d66b7afa9b8"
 +++
 
 The Dreamtime is a finite period of time in which people have enough Slack and Excess resources to resist Moloch/Collective action problem/Red Queen's race. This is the time of Non-zero-sum games. It's a time where dreams are real.
 
-An example of dreamtime would be the time between the discovery of new arable land and the saturation of that land.
+An example of dreamtime would be the time between the discovery of new arable land and the saturation of that land. Another would be whalefall. It's a time when there is plenty for all.
 
 Dreamtime starts when something new happens or is discovered which changes the quantity or efficiency of _stuff_:
 
@@ -37,7 +37,7 @@ Dreamtime starts when something new happens or is discovered which changes the q
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“The Dreaming.” 2024. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=The_Dreaming&oldid=1206895393">https://en.wikipedia.org/w/index.php?title=The_Dreaming&#38;oldid=1206895393</a>.</div>
 </div>
 

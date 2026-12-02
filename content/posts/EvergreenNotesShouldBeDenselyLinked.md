@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2022-02-22T07:04:00-08:00
 lastmod = 2026-01-12T22:31:00-08:00
 tags = ["reference"]
-categories = ["reference"]
 draft = false
 slug = "6037800d-34c3-4d62-a33b-3931d694f083"
 +++
@@ -28,6 +27,6 @@ slug = "6037800d-34c3-4d62-a33b-3931d694f083"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Matuschak, Andy. n.d. “Evergreen Notes Should Be Densely Linked.” Andy’s working notes. Accessed February 22, 2022. <a href="https://notes.andymatuschak.org/z2HUE4ABbQjUNjrNemvkTCsLa1LPDRuwh1tXC">https://notes.andymatuschak.org/z2HUE4ABbQjUNjrNemvkTCsLa1LPDRuwh1tXC</a>.</div>
 </div>

@@ -10,12 +10,6 @@ slug = "001f6ae7-a549-4e90-a571-783d9a20fcc3"
 Avoid using qualifying language (e.g. "perhaps" and "probably") to increase the [strength]({{< relref "HowWriteUsefully.md" >}}) of your writing.
 
 
-## Bibliography {#bibliography}
-
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
-</div>
-
-
 ## Backlinks {#backlinks}
 
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

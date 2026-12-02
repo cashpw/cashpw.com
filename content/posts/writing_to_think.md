@@ -31,7 +31,7 @@ See:
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Popova, Maria, and ʻAmit ʻOfrah. 2024. <i>The Universe in Verse: 15 Portals to Wonder through Science &#38; Poetry</i>. North Adams, MA: Storey Publishing.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_2"></a>Raab, Diana, ed. 2010. <i>Writers and Their Notebooks</i>. Columbia, S.C: University of South Carolina Press.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_3"></a>“Writing Is Thinking: Learning to Write with Confidence | Hacker News.” n.d. Accessed September 23, 2023. <a href="https://news.ycombinator.com/item?id=21172686">https://news.ycombinator.com/item?id=21172686</a>.</div>

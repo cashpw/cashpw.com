@@ -34,7 +34,7 @@ See [Smart guy productivity pitfalls]({{< relref "smart_guy_productivity_pitfall
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>argumate. n.d. “Fucking around for Three Days and Then Making a..” Tumblr. Tumblr. Accessed November 22, 2023. <a href="https://argumate.tumblr.com/post/611552472439439360/fucking-around-for-three-days-and-then-making-a">https://argumate.tumblr.com/post/611552472439439360/fucking-around-for-three-days-and-then-making-a</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_2"></a>Bateman, Michael. 2024. “In Defense of Trying Hard. Passing Time.” Substack newsletter. April 8, 2024. <a href="https://passingtime.substack.com/p/in-defense-of-trying-hard">https://passingtime.substack.com/p/in-defense-of-trying-hard</a>.</div>
 </div>

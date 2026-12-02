@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2021-05-30T12:44:00-07:00
 lastmod = 2026-01-04T21:15:00-08:00
 tags = ["quote"]
-categories = ["quote"]
 draft = false
 slug = "7c49d995-a4d4-4c95-84c0-9dae9d8ab498"
 +++
@@ -20,7 +19,7 @@ Related: Pedagogy, Growth mindset, Fixed mindset.
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Herbert, Frank. 1999. <i>Dune</i>. London: Victor Gollancz.</div>
 </div>
 

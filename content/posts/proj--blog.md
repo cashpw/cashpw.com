@@ -2,14 +2,13 @@
 title = "Personal website"
 author = ["Cash Prokop-Weaver"]
 date = 2025-11-22T11:22:00-08:00
-lastmod = 2026-01-12T22:55:00-08:00
+lastmod = 2026-09-01T05:18:00-07:00
 tags = ["project"]
-categories = ["project"]
 draft = false
 slug = "21336625-aab6-421f-98c8-988538fc0846"
 +++
 
-I thought I'd write a little bit about this blog for anyone curious as well as for my future{{< sidenote >}}So I can remember what I've done, and why.{{< /sidenote >}}and present{{< sidenote >}}[Write to think]({{< relref "writing_to_think.md" >}}){{< /sidenote >}}selves.
+I thought I'd write a little bit about this blog for anyone curious as well as for my future{{< sidenote >}}So I can remember what I've done, and why.{{< /sidenote >}} and present{{< sidenote >}}[Write to think]({{< relref "writing_to_think.md" >}}){{< /sidenote >}} selves.
 
 The purpose of this blog --- of me publishing any of these notes, which would otherwise still be written, but for my eyes only --- is primarily from my benefit: knowing (hoping) that others will read what I've written encourages me to write better and to [think]({{< relref "writing_to_think.md" >}}) critically. It's good, to some [extent]({{< relref "hide_private_links_on_blog.md" >}}), to build something in public. I hope these notes can be of some use to the reader.
 
@@ -20,7 +19,7 @@ I've opted to publish under my own control because I like tinkering and want to 
 
 ## Theme {#theme}
 
-I've chosen to use a theme based on [tufte-css](https://github.com/edwardtufte/tufte-css) and loikein's{{< sidenote >}}And [slashformotion](https://github.com/slashformotion/hugo-tufte) and [shawnohare](https://github.com/shawnohare/hugo-tufte) before them.{{< /sidenote >}}[Hugo theme implementation](https://github.com/loikein/hugo-tufte). I discovered through tufte-style websites{{< sidenote >}}[lawler.io](http://lawler.io), [gwern.net](https://gwern.net){{< /sidenote >}}, [discussions on hacker news](https://hn.algolia.com/?dateRange=all&page=0&prefix=true&query=tufte-css&sort=byPopularity&type=story). Lines are ~75 characters wide{{< sidenote >}}"[...] line lengths fall between 45 and 75 characters per line (cpl), though the ideal is 66 cpl (including letters and spaces)." (<a href="#citeproc_bib_item_1">“Line Length” 2025</a>){{< /sidenote >}}and there's copious white space.
+I've chosen to use a theme based on [tufte-css](https://github.com/edwardtufte/tufte-css) and loikein's{{< sidenote >}}And [slashformotion](https://github.com/slashformotion/hugo-tufte) and [shawnohare](https://github.com/shawnohare/hugo-tufte) before them.{{< /sidenote >}} [Hugo theme implementation](https://github.com/loikein/hugo-tufte). I discovered through tufte-style websites{{< sidenote >}}[lawler.io](http://lawler.io), [gwern.net](https://gwern.net){{< /sidenote >}}, [discussions on hacker news](https://hn.algolia.com/?dateRange=all&page=0&prefix=true&query=tufte-css&sort=byPopularity&type=story). Lines are ~75 characters wide{{< sidenote >}}"[...] line lengths fall between 45 and 75 characters per line (cpl), though the ideal is 66 cpl (including letters and spaces)." (<a href="#citeproc_bib_item_1">“Line Length” 2025</a>){{< /sidenote >}} and there's copious white space.
 
 
 ## Features {#features}
@@ -28,55 +27,30 @@ I've chosen to use a theme based on [tufte-css](https://github.com/edwardtufte/t
 
 ### Sidenotes {#sidenotes}
 
-I enjoy the `sidenote` feature{{< sidenote >}}Further discussion on [scottstuff.net](https://scottstuff.net/posts/2024/12/17/more-notes-on-notes/) and [gwern.net](https://gwern.net/sidenote#sn1){{< /sidenote >}}of this theme for non-essential tidbits and extras. I publish each blog post from an `org-mode` note using `ox-hugo`. Neither of these support `sidenote` by default. However, `org-mode` does support [footnotes](https://orgmode.org/manual/Creating-Footnotes.html), so I{{< sidenote >}}Gemini 3.0 flash and edited by me{{< /sidenote >}}wrote the following to convert footnotes to `sidenote` shortcodes.
+I enjoy the `sidenote` feature{{< sidenote >}}Further discussion on [scottstuff.net](https://scottstuff.net/posts/2024/12/17/more-notes-on-notes/) and [gwern.net](https://gwern.net/sidenote#sn1){{< /sidenote >}} of this theme for non-essential tidbits and extras. I publish each blog post from an `org-mode` note using `ox-hugo`. Neither of these support `sidenote` by default. However, `org-mode` does support [footnotes](https://orgmode.org/manual/Creating-Footnotes.html), so I{{< sidenote >}}Gemini 3.0 flash and edited by me{{< /sidenote >}} wrote the following to convert footnotes to `sidenote` shortcodes.
+
+Footnotes are transcoded inline into Hugo `sidenote` shortcodes by the derived `'cashpw-hugo` backend in `lisp/cashpw-blog.el`, while `cashpw-blog--inner-template` suppresses the bottom footnote section:
 
 ```emacs-lisp
-(defun cashpw/org-rewrite-footnotes-to-shortcodes ()
-  "Rewrite standard Org footnotes to Hugo 'sidenote' shortcodes.
+;; Excerpt from lisp/cashpw-blog.el:
+(defun cashpw-blog--footnote-reference (footnote-reference contents info)
+  "Transcode FOOTNOTE-REFERENCE with CONTENTS and INFO into a Hugo sidenote."
+  (let* ((raw-body
+          (if contents
+              contents
+            (org-export-data
+             (org-export-get-footnote-definition footnote-reference info)
+             info)))
+         (clean (replace-regexp-in-string
+                 "[ \t]*\n+[ \t]*" " "
+                 (string-trim (or raw-body "")))))
+    (format "{{</* sidenote */>}}%s{{</* /sidenote */>}}" clean)))
 
-  1. Extracts content from the '* Footnotes' section.
-  2. Replaces inline references (e.g. [fn:1]) with {{</* sidenote */>}}...{{</* /sidenote */>}}.
-  3. Deletes the '* Footnotes' heading and its subtree."
-  (interactive)
-  (save-excursion
-    (let* ((ast (org-element-parse-buffer))
-           (definitions (make-hash-table :test 'equal))
-           (references nil))
-      (org-element-map
-          ast 'footnote-definition
-        (lambda (fn-def)
-          (let* ((label (org-element-property :label fn-def))
-                 (beg (org-element-property :contents-begin fn-def))
-                 (end (org-element-property :contents-end fn-def))
-                 ;; Get text and strip surrounding whitespace
-                 (content
-                  (when (and beg end)
-                    (string-trim (buffer-substring-no-properties beg end)))))
-            (when (and label content)
-              (puthash label content definitions)))))
-      (org-element-map
-          ast 'footnote-reference (lambda (fn-ref) (push fn-ref references)))
-      (setq references
-            (sort references
-                  (lambda (a b)
-                    (> (org-element-property :begin a)
-                       (org-element-property :begin b)))))
-      (dolist (ref references)
-        (let* ((label (org-element-property :label ref))
-               (content (gethash label definitions))
-               (beg (org-element-property :begin ref))
-               (end (org-element-property :end ref)))
-          (when content
-            (goto-char beg)
-            (delete-region beg end)
-            (insert
-             (format "@@hugo:{{</* sidenote */>}}@@%s@@hugo:{{</* /sidenote */>}}@@"
-                     content)))))
-      (goto-char (point-min))
-      (let ((case-fold-search t)) ;; Case insensitive
-        (when (re-search-forward "^\\*+ Footnotes" nil t)
-          (org-back-to-heading)
-          (org-cut-subtree))))))
+(defun cashpw-blog--inner-template (contents info)
+  "Transcode CONTENTS with INFO via `org-hugo-inner-template', sans footnotes."
+  (cl-letf (((symbol-function 'org-blackfriday-footnote-section)
+             (lambda (&rest _) "")))
+    (org-hugo-inner-template contents info)))
 ```
 
 
@@ -120,9 +94,9 @@ I can set the CSS class in `org-mode`:
 
 Epigraphs are fancy blockquotes:
 
-{{< epigraph author="Princess Irulan" cite="Dune" detail="p.1" >}}A beginning is the time for taking the most delicate care that the balances are correct.{{</ epigraph >}}
+{{< epigraph author="Princess Irulan" cite="Dune" detail="p.1" >}}A beginning is the time for taking the most delicate care that the balances are correct.{{< /epigraph >}}
 
-I created a custom block to specify epigraphs in `org-mode`:
+I specify epigraphs in `org-mode` as a special block:
 
 ```org
 #+begin_epigraph :author "Princess Irulan" :cite Dune :detail p.1
@@ -130,144 +104,92 @@ A beginning is the time for taking the most delicate care that the balances are 
 #+end_epigraph
 ```
 
-```emacs-lisp
-;; https://github.com/cashpw/org-defblock
-;; (require 'org-defblock)
+The derived `'cashpw-hugo` backend in `lisp/cashpw-blog.el` transcodes `epigraph` (and nested `quote2..5`) blocks directly:
 
-(org-defblock
- epigraph (author nil cite nil detail nil)
- (let* ((params
-         (cl-loop
-          for (key . val) in
-          `(("author" . ,author)
-            ("cite" . ,cite)
-            ("detail" . ,detail))
-          when val collect (format "%s=\"%s\"" key val)))
-        (attrs
-         (if params
-             (concat " " (mapconcat #'identity params " "))
-           ""))
-        (split-content
-         (--filter
-          (not
-           (or (s-starts-with-p "#+begin_export" it)
-               (s-starts-with-p "#+end_export" it)))
-          (s-split "\n" contents))))
-   (cashpw/log "author: %s, cite: %s, detail: %s" author cite detail)
-   (pcase backend
-     (`hugo
-      (format "{{</* epigraph%s */>}}%s{{</*/ epigraph */>}}"
-              attrs
-              (s-trim (s-join "\n" split-content))))
-     (`md (s-join "\n" (--map (format "> %s" it) split-content)))
-     (`markdown (s-join "\n" (--map (format "> %s" it) split-content)))
-     (_ (s-join "\n" split-content)))))
+```emacs-lisp
+;; Excerpt from lisp/cashpw-blog.el:
+(defun cashpw-blog--special-block (special-block contents info)
+  "Transcode SPECIAL-BLOCK (`epigraph', `quote2..5') with CONTENTS and INFO."
+  (let ((block-type (org-element-property :type special-block)))
+    (cond
+     ((string= block-type "epigraph")
+      (let* ((raw-params (org-element-property :parameters special-block))
+             (alist (when (and raw-params
+                               (not (string-empty-p (string-trim raw-params))))
+                      (org-babel-parse-header-arguments raw-params)))
+             (parts (cl-loop for (k . name) in '((:author . "author")
+                                                 (:cite   . "cite")
+                                                 (:detail . "detail"))
+                             for val = (alist-get k alist)
+                             when val
+                             collect (format "%s=\"%s\"" name val)))
+             (attrs (if parts
+                        (concat " " (mapconcat #'identity parts " "))
+                      "")))
+        (format "{{</* epigraph%s */>}}%s{{</* /epigraph */>}}"
+                attrs (string-trim (or contents "")))))
+     ((member block-type '("quote2" "quote3" "quote4" "quote5"))
+      (org-blackfriday-quote-block special-block contents info))
+     (t
+      (org-hugo-special-block special-block contents info)))))
 ```
 
 
 ### Backlinks {#backlinks}
 
-The following adds the "Backlinks" heading and populates it with (public) notes which link to the current note.
+Backlinks are computed directly from disk during blog export in `lisp/cashpw-blog.el`. The scanner collects outgoing `[[id:...]]` links outside `:noexport:` and `:FC_ALGO:` subtrees from `:public:` notes, deduplicates and sorts them deterministically by source title, and appends a `* Backlinks` section in a temporary export buffer (never mutating the source note).
 
 ```emacs-lisp
-(defun cashpw/org-roam-get-backlinks-for-current-node ()
-  "Return unique list of `org-roam-node's which link back to current node."
-  (when (org-roam-file-p)
-    (let ((-compare-fn
-           ;; For -uniq
-           (lambda (a b)
-             (string=
-              (org-roam-node-id (org-roam-backlink-source-node a))
-              (org-roam-node-id (org-roam-backlink-source-node b))))))
-      (-uniq
-       (--filter
-        (let ((source-node (org-roam-backlink-source-node it)))
-          ;; Remove flashcards
-          (not (assoc "FC_ALGO" (org-roam-node-properties source-node))))
-        (org-mem-roamy-mk-backlinks (org-roam-node-at-point)))))))
-
-(defun cashpw/org-roam-get-public-backlinks-for-current-node ()
-  "Return unique list of `org-roam-node's which link back to current node."
-  (when (org-roam-file-p)
-    (let ((-compare-fn
-           ;; For -uniq
-           (lambda (a b)
-             (string=
-              (org-roam-node-id (org-roam-backlink-source-node a))
-              (org-roam-node-id (org-roam-backlink-source-node b))))))
-      (-uniq
-       (--filter
-        (let ((source-node (org-roam-backlink-source-node it)))
-          (and
-           ;; Remove flashcards
-           (not (assoc "FC_ALGO" (org-roam-node-properties source-node)))
-           ;; Remove non-public nodes
-           (member "public" (org-roam-node-tags source-node))))
-        (org-mem-roamy-mk-backlinks (org-roam-node-at-point)))))))
-
-(defun cashpw/org-roam--export-backlinks (backend)
-  "Add backlinks to roam buffer for export; see `org-export-before-processing-hook'."
-  (pcase backend
-    ('hugo
-     (when (org-roam-file-p)
-       (let*
-           ((backlinks
-             (--sort
-              ;; Alpha sort, descending
-              (string<
-               (org-roam-node-title (org-roam-backlink-source-node it))
-               (org-roam-node-title (org-roam-backlink-source-node other)))
-              (cashpw/org-roam-get-public-backlinks-for-current-node)))
-            (backlinks-as-string
-             (--reduce-from
-              (let* ((source-node (org-roam-backlink-source-node it))
-                     (id (org-roam-node-id source-node))
-                     (file (org-roam-node-file source-node))
-                     (title (org-roam-node-title source-node)))
-                (concat acc (s-lex-format "- [[id:${id}][${title}]]\n")))
-              "" backlinks)))
-         (unless (string-empty-p backlinks-as-string)
-           (save-excursion
-             (goto-char (point-max))
-             (insert (concat "\n* Backlinks\n" backlinks-as-string)))))))
-    (_ nil)))
-
-(add-hook!
- 'org-export-before-processing-hook 'cashpw/org-roam--export-backlinks)
+;; Excerpt from lisp/cashpw-blog.el (`cashpw-blog--prepare-export-buffer'):
+(when-let* ((edges (and file-id
+                        (gethash file-id (cashpw-blog-index-backlinks index)))))
+  (save-excursion
+    (goto-char (point-max))
+    (unless (or (bobp) (eq (char-before) ?\n))
+      (insert "\n"))
+    (insert "\n* Backlinks\n")
+    (dolist (edge edges)
+      (insert (format "- %s\n"
+                      (org-link-make-string (concat "id:" (car edge))
+                                            (cdr edge)))))))
 ```
 
 
 ### Citations {#citations}
 
-I have dedicated notes for some citations and prefer to replace the usual bibliography citation with links to those notes.
+I have dedicated notes for some citations and prefer to replace the usual bibliography citation with links to those notes. In `lisp/cashpw-blog.el`, a `:filter-parse-tree` pass on the derived `'cashpw-hugo` backend rewrites single-key unstyled `[cite:@key]` elements in the Org AST (leaving code blocks untouched) and removes `* Bibliography` whenever zero citations remain.
 
 ```emacs-lisp
-(defun cashpw/org-roam--replace-citations-with-id-links (backend)
-  "Replace [cite:@key] with [[id:ID][Title]] in current buffer if they're public."
-  (pcase backend
-    ('hugo
-     (save-excursion
-       (goto-char (point-min))
-       ;; Search for the pattern [cite:@foo] and capturing "foo".
-       (while (re-search-forward "\\[cite:@\\([^]]+\\)\\]" nil t)
-         (when-let ((entry
-                     (org-mem-entry-by-roam-ref (concat "@" (match-string 1)))))
-           (when (member "public" (org-mem-entry-tags entry))
-             (let ((id (org-mem-entry-id entry)))
-               (unless (save-match-data (string= (org-roam-id-at-point) id))
-                 (replace-match (org-link-make-string
-                                 (format "id:%s" id) (org-mem-entry-title entry))
-                                'fixedcase 'literal))))))))
-    (_ nil)))
-
-(add-hook!
- 'org-export-before-processing-hook
- 'cashpw/org-roam--replace-citations-with-id-links)
+;; Excerpt from lisp/cashpw-blog.el (`cashpw-blog--filter-parse-tree'):
+(org-element-map tree 'citation
+  (lambda (cit)
+    (let ((refs (org-element-contents cit)))
+      (when (and (null (org-element-property :style cit))
+                 (null (org-element-property :prefix cit))
+                 (null (org-element-property :suffix cit))
+                 (= (length refs) 1)
+                 (null (org-element-property :prefix (car refs)))
+                 (null (org-element-property :suffix (car refs))))
+        (let* ((key (org-element-property :key (car refs)))
+               (target (and key (gethash (concat "@" key) ref->target))))
+          (when (and target
+                     (not (equal (car target) cashpw-blog--active-file-id)))
+            (org-element-set-element
+             cit
+             (org-element-create
+              'link
+              (list :type "id"
+                    :path (car target)
+                    :raw-link (concat "id:" (car target))
+                    :format 'bracket
+                    :post-blank (or (org-element-property :post-blank cit) 0))
+              (cdr target))))))))
+  info)
 ```
 
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“Line Length.” 2025. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=Line_length&oldid=1326290342">https://en.wikipedia.org/w/index.php?title=Line_length&#38;oldid=1326290342</a>.</div>
 </div>

@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2022-02-06T16:53:00-08:00
 lastmod = 2026-01-10T23:08:00-08:00
 tags = ["reference"]
-categories = ["reference"]
 draft = false
 slug = "b481f4e5-63b4-4455-8406-49825121b06c"
 +++
@@ -54,7 +53,7 @@ The idea rings true to me when I think about how chess masters describe thinking
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Chin, Cedric. 2020. “Expertise Is ’Just’ Pattern Matching.” Commonplace - The Commoncog Blog. January 21, 2020. <a href="https://commoncog.com/blog/expertise-is-just-pattern-matching/">https://commoncog.com/blog/expertise-is-just-pattern-matching/</a>.</div>
 </div>
 

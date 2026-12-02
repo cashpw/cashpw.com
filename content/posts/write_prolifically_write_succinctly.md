@@ -22,7 +22,7 @@ slug = "d077ef5b-766b-4239-a40f-f775e101e185"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Crittenden, Mike. 2020. “Write 5x More but Write 5x Less.” Mike Crittenden. October 2, 2020. <a href="https://critter.blog/2020/10/02/write-5x-more-but-write-5x-less/">https://critter.blog/2020/10/02/write-5x-more-but-write-5x-less/</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_2"></a>“Write More, but Less.” n.d. Accessed November 13, 2022. <a href="https://azdavis.net/posts/write-more-but-less/">https://azdavis.net/posts/write-more-but-less/</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_3"></a>“Write More, but Shorter.” n.d. Accessed November 13, 2022. <a href="https://blog.kewah.com/2021/write-more-but-shorter/">https://blog.kewah.com/2021/write-more-but-shorter/</a>.</div>

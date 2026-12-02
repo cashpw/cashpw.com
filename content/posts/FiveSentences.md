@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2022-02-15T13:21:00-08:00
 lastmod = 2026-01-10T12:19:00-08:00
 tags = ["reference"]
-categories = ["reference"]
 draft = false
 slug = "ef3d7a17-747d-485c-83b3-4404c1ab67e8"
 +++
@@ -22,6 +21,11 @@ slug = "ef3d7a17-747d-485c-83b3-4404c1ab67e8"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“Five Sentences.” n.d. Accessed February 15, 2022. <a href="http://five.sentenc.es/">http://five.sentenc.es/</a>.</div>
 </div>
+
+
+## Backlinks {#backlinks}
+
+-   [Use plain language]({{< relref "use_plain_language.md" >}})

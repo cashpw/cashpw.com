@@ -14,7 +14,7 @@ slug = "06a9a5fb-36db-42f7-841d-96f365aad3e7"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“BLUF (Communication).” 2024. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=BLUF_(communication)&oldid=1203076634">https://en.wikipedia.org/w/index.php?title=BLUF_(communication)&#38;oldid=1203076634</a>.</div>
 </div>
 

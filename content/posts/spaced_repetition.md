@@ -95,7 +95,7 @@ Refer to (<a href="#citeproc_bib_item_1">Borretti 2023</a>)
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Borretti, Fernando. 2023. “Effective Spaced Repetition.” Fernando Borretti. April 10, 2023. <a href="https://borretti.me/article/effective-spaced-repetition">https://borretti.me/article/effective-spaced-repetition</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_2"></a>Branwen, Gwern. 2009. “Spaced Repetition for Efficient Learning,” March. <a href="https://www.gwern.net/Spaced-repetition">https://www.gwern.net/Spaced-repetition</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_3"></a>“Spaced Repetition.” 2022. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=Spaced_repetition&oldid=1068245869">https://en.wikipedia.org/w/index.php?title=Spaced_repetition&#38;oldid=1068245869</a>.</div>

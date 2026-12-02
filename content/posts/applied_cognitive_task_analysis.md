@@ -2,7 +2,7 @@
 title = "Applied cognitive task analysis"
 author = ["Cash Prokop-Weaver"]
 date = 2023-09-08T15:18:00-07:00
-lastmod = 2026-01-10T23:17:00-08:00
+lastmod = 2026-09-01T10:08:00-07:00
 draft = false
 slug = "31152f53-1769-454c-be11-643a5405eb5d"
 +++
@@ -10,7 +10,7 @@ slug = "31152f53-1769-454c-be11-643a5405eb5d"
 Applied cognitive task analysis, as outlined in [Laura Militello and Robert Hutton | Applied Cognitive Task Analysis (ACTA): A Practitioner's Toolkit for Understanding Cognitive Task Demands]({{< relref "laura_militello_and_robert_hutton_applied_cognitive_task_analysis_acta_a_practitioner_s_toolkit_for_understanding_cognitive_task_demands.md" >}}), is a technique for extracting expertise which is simpler than Cognitive task analysis. There are four steps:
 
 1.  Create a [Task diagram](#task-diagram)
-    1.  Ask the subject matter expert to decompose the task in to steps, or subtasks, into 3-6{{< sidenote >}}"The interviewer limits the SME to between three and six steps, to ensure that time is not wasted delving into minute detail during the surface-level interview." [Laura Militello and Robert Hutton | Applied Cognitive Task Analysis (ACTA): A Practitioner's Toolkit for Understanding Cognitive Task Demands]({{< relref "laura_militello_and_robert_hutton_applied_cognitive_task_analysis_acta_a_practitioner_s_toolkit_for_understanding_cognitive_task_demands.md" >}}){{< /sidenote >}}steps
+    1.  Ask the subject matter expert to decompose the task in to steps, or subtasks, into 3-6{{< sidenote >}}"The interviewer limits the SME to between three and six steps, to ensure that time is not wasted delving into minute detail during the surface-level interview." [Laura Militello and Robert Hutton | Applied Cognitive Task Analysis (ACTA): A Practitioner's Toolkit for Understanding Cognitive Task Demands]({{< relref "laura_militello_and_robert_hutton_applied_cognitive_task_analysis_acta_a_practitioner_s_toolkit_for_understanding_cognitive_task_demands.md" >}}){{< /sidenote >}} steps
 
         "Think about what you do when you perform &lt;task of interest&gt;. Can you break this down into less than six, but more than three steps?" (<a href="#citeproc_bib_item_1">Chin 2021</a>)
 
@@ -210,7 +210,7 @@ The cognitive demands table is a reader-friendly presentation of the data you've
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Chin, Cedric. 2021. “An Easier Method for Extracting Tacit Knowledge.” Commoncog. April 27, 2021. <a href="https://commoncog.com/an-easier-method-for-extracting-tacit-knowledge/">https://commoncog.com/an-easier-method-for-extracting-tacit-knowledge/</a>.</div>
 </div>
 

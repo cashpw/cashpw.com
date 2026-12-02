@@ -6,6 +6,9 @@ on:
       - main # Set a branch to deploy
   pull_request:
 
+permissions:
+  contents: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -20,11 +23,11 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "0.153.0"
+          hugo-version: "0.167.0"
           extended: true
 
       - name: Build
-        run: hugo --minify
+        run: hugo --gc --minify --panicOnWarning
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4

@@ -14,11 +14,11 @@ slug = "6eb374ad-69aa-476d-b1d8-02714ffc094f"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“Naturalistic Decision-Making.” 2023. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=Naturalistic_decision-making&oldid=1156555700">https://en.wikipedia.org/w/index.php?title=Naturalistic_decision-making&#38;oldid=1156555700</a>.</div>
 </div>
 
 
 ## Backlinks {#backlinks}
 
--   [How to improve at Recognition-primed decision making?]({{< relref "recognition_primed_decision_making_model.md#how-to-improve-at-recognition-primed-decision-making" >}})
+-   [Recognition-primed decision]({{< relref "recognition_primed_decision_making_model.md" >}})

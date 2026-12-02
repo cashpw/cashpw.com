@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2022-02-06T13:12:00-08:00
 lastmod = 2026-01-04T21:13:00-08:00
 tags = ["reference"]
-categories = ["reference"]
 draft = false
 slug = "18745aec-fcd1-4dd5-a55f-73fdc409aacb"
 +++
@@ -35,7 +34,7 @@ I also notice that the author [includes (sometimes long) relevant quotes from li
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Griffes, Milan. n.d. “(A).” Flight From Perfection ·. Accessed September 17, 2020. <a href="https://www.flightfromperfection.com/(a).html">https://www.flightfromperfection.com/(a).html</a>.</div>
 </div>
 

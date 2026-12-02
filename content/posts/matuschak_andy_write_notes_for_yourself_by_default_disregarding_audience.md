@@ -4,7 +4,6 @@ author = ["Cash Weaver"]
 date = 2023-08-03T08:07:00-07:00
 lastmod = 2026-01-12T23:03:00-08:00
 tags = ["reference"]
-categories = ["reference"]
 draft = false
 slug = "2c8acd36-620a-47a7-8d3a-63594fd2065c"
 +++
@@ -20,16 +19,16 @@ slug = "2c8acd36-620a-47a7-8d3a-63594fd2065c"
 >
 > When it's a topic I understand well, I can write notes for both myself and an audience simultaneously. But that sometimes produces the false impression that I can pull this off all the time! To avoid that false impression, I'll write notes for myself "by default," and only "opt into" writing notes for an audience explicitly.
 >
-> 1.  What bad habit do I often fall into when writing evergreen notes in preparation for public writing?<br />
-> 2.  I'll try to do my public writing as part of my first pass on the notes.
+> A. What bad habit do I often fall into when writing evergreen notes in preparation for public writing?<br />
+> B. I'll try to do my public writing as part of my first pass on the notes.
 >
-> 3.  Why do I often find myself stuck when I try to write evergreen notes as publishable prose for an audience?<br />
-> 4.  When a topic is hard enough to distill on its own, the extra cognitive load of considering a reader overwhelms me.
+> C. Why do I often find myself stuck when I try to write evergreen notes as publishable prose for an audience?<br />
+> D. When a topic is hard enough to distill on its own, the extra cognitive load of considering a reader overwhelms me.
 
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Matuschak, Andy. n.d. “Write Notes for Yourself by Default, Disregarding Audience.” Andy’s working notes. Accessed August 3, 2023. <a href="https://notes.andymatuschak.org/zXDPrYcxUSZbF5M8vM5Y1U9">https://notes.andymatuschak.org/zXDPrYcxUSZbF5M8vM5Y1U9</a>.</div>
 </div>
 

@@ -18,12 +18,6 @@ The details of how I write and publish the notes in my [personal knowledge manag
 Also see Why I write notes.
 
 
-## Bibliography {#bibliography}
-
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
-</div>
-
-
 ## Backlinks {#backlinks}
 
 -   [Personal website]({{< relref "proj--blog.md" >}})

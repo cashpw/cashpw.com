@@ -16,7 +16,7 @@ Mind the [Taste gap]({{< relref "taste_gap.md" >}}). See [How to become an exper
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“Git Gud.” n.d. Know Your Meme. Accessed September 30, 2022. <a href="https://knowyourmeme.com/memes/git-gud">https://knowyourmeme.com/memes/git-gud</a>.</div>
 </div>
 

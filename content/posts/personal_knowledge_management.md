@@ -14,7 +14,7 @@ slug = "773406e0-fe95-41f4-a254-b2c6ade18ce9"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“Personal Knowledge Management.” 2022. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=Personal_knowledge_management&oldid=1112158308">https://en.wikipedia.org/w/index.php?title=Personal_knowledge_management&#38;oldid=1112158308</a>.</div>
 </div>
 

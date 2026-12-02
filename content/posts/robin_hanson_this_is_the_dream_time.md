@@ -4,7 +4,6 @@ author = ["Cash Weaver"]
 date = 2023-01-08T18:52:00-08:00
 lastmod = 2026-01-09T11:35:00-08:00
 tags = ["reference"]
-categories = ["reference"]
 draft = false
 slug = "35ea6ba6-1937-4a70-befa-81191ff059fa"
 +++
@@ -36,6 +35,6 @@ See [This is the dreamtime]({{< relref "this_is_the_dreamtime.md" >}}).
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Hanson, Robin. 2009. “This Is the Dream Time.” September 28, 2009. <a href="https://www.overcomingbias.com/2009/09/this-is-the-dream-time.html">https://www.overcomingbias.com/2009/09/this-is-the-dream-time.html</a>.</div>
 </div>

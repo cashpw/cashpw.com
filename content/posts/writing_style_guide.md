@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2022-02-05T13:12:00-08:00
 lastmod = 2026-01-04T21:15:00-08:00
 tags = ["meta"]
-categories = ["meta"]
 draft = false
 slug = "05911fff-a79b-4462-bf6d-a3cec4e1c9f2"
 +++
@@ -99,7 +98,7 @@ Backlinks are the backbone of a powerful [zettelkasten]({{< relref "Zettelkasten
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Herbert, Frank. 1999. <i>Dune</i>. London: Victor Gollancz.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_2"></a>Swartz, Aaron. 2010. “Theory of Change.” March 14, 2010. <a href="http://www.aaronsw.com/weblog/theoryofchange">http://www.aaronsw.com/weblog/theoryofchange</a>.</div>
 </div>

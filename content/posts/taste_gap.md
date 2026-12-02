@@ -26,7 +26,7 @@ The gap between a person's ability to recognize "good" work and their ability to
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Glass, Ira, ed. 2009. <i>On Good Taste</i>. Directed by Ira Glass. <a href="https://www.youtube.com/watch?v=X2wLP0izeJE">https://www.youtube.com/watch?v=X2wLP0izeJE</a>.</div>
 </div>
 

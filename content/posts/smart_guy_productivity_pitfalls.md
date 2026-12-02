@@ -4,7 +4,6 @@ author = ["Cash Weaver"]
 date = 2022-12-20T10:22:00-08:00
 lastmod = 2026-01-10T22:35:00-08:00
 tags = ["reference"]
-categories = ["reference"]
 draft = false
 slug = "9ed16182-a4a5-4bf6-a5c7-b6196c6eca97"
 +++
@@ -122,7 +121,7 @@ This reads similarly to me as saying that someone should recover without crutche
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“Smart Guy Productivity Pitfalls.” n.d. Accessed December 20, 2022. <a href="http://bookofhook.blogspot.com/2013/03/smart-guy-productivity-pitfalls.html">http://bookofhook.blogspot.com/2013/03/smart-guy-productivity-pitfalls.html</a>.</div>
 </div>
 

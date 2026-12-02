@@ -2,7 +2,7 @@
 title = "Purposeful practice"
 author = ["Cash Prokop-Weaver"]
 date = 2023-06-07T08:41:00-07:00
-lastmod = 2026-01-10T22:41:00-08:00
+lastmod = 2026-08-15T11:55:00-07:00
 draft = false
 slug = "2bb656cd-6834-4534-95e2-c77df28ffccb"
 +++
@@ -19,7 +19,7 @@ slug = "2bb656cd-6834-4534-95e2-c77df28ffccb"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Chin, Cedric. 2019. “The Problems with Deliberate Practice.” Commonplace - The Commoncog Blog. January 29, 2019. <a href="https://commoncog.com/blog/the-problems-with-deliberate-practice/">https://commoncog.com/blog/the-problems-with-deliberate-practice/</a>.</div>
 </div>
 

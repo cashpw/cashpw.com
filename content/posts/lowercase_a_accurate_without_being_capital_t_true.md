@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2023-01-12T14:39:00-08:00
 lastmod = 2026-01-10T23:10:00-08:00
 tags = ["quote"]
-categories = ["quote"]
 draft = false
 slug = "9b054cbc-f7f4-4443-b28a-65d66eef4880"
 +++
@@ -18,7 +17,7 @@ Describes a condition in which a certain framing is correct in that acting as if
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Danskin, Ian. 2019. “The Card Says Moops.” Tumblr. Innuendo Studios. January 25, 2019. <a href="https://innuendostudios.tumblr.com/post/182302598987/new-video-essay-internet-reactionaries-argue-as">https://innuendostudios.tumblr.com/post/182302598987/new-video-essay-internet-reactionaries-argue-as</a>.</div>
 </div>
 

@@ -2,12 +2,12 @@
 title = "Notes should be private by default"
 author = ["Cash Prokop-Weaver"]
 date = 2024-07-04T06:47:00-07:00
-lastmod = 2025-12-18T20:46:00-08:00
+lastmod = 2026-09-17T11:30:00-07:00
 draft = false
 slug = "fc2ae791-d310-46b9-9e30-19ca765cac1d"
 +++
 
-I prefer notes in my [personal knowledge management]({{< relref "personal_knowledge_management.md" >}}) system to be private by default. You may want to do the same. Private-by-default notes allow me to feel more free in writing because I'm not worried about nuance or presentation.
+I prefer notes in my [personal knowledge management]({{< relref "personal_knowledge_management.md" >}}) system to be private by default. You may want to do the same. Private-by-default notes give me a place to be open and honest and rough and silence the little critic who worries about being misinterpreted by others and drives me to censor myself. Later, when the note is more polished, I can think about publishing it.
 
 
 ## Backlinks {#backlinks}

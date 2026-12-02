@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2022-02-06T17:42:00-08:00
 lastmod = 2026-01-05T13:38:00-08:00
 tags = ["reference"]
-categories = ["reference"]
 draft = false
 slug = "70afedd4-60d2-4e2e-87e1-04999d90079e"
 +++
@@ -66,7 +65,7 @@ Additionally, for Graham, a useful essay is one which says things as simply as p
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Graham, Paul. n.d. “How to Write Usefully.” Accessed February 7, 2022. <a href="http://paulgraham.com/useful.html">http://paulgraham.com/useful.html</a>.</div>
 </div>
 

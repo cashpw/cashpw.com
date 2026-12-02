@@ -19,6 +19,6 @@ slug = "daf88d81-5a4b-47d0-b776-7510724f0e02"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Appleton, Maggie. 2025. “A Brief History &#38; Ethos of the Digital Garden.” October 14, 2025. <a href="https://maggieappleton.com/garden-history">https://maggieappleton.com/garden-history</a>.</div>
 </div>

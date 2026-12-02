@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2022-02-06T18:03:00-08:00
 lastmod = 2025-12-18T20:45:00-08:00
 tags = ["reference"]
-categories = ["reference"]
 draft = false
 slug = "b130e6f2-31a1-4c3a-ae8b-7d8208a69710"
 +++
@@ -22,7 +21,7 @@ Related: [Personal knowledge management]({{< relref "personal_knowledge_manageme
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“Zettelkasten.” 2021. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=Zettelkasten&oldid=1060558761">https://en.wikipedia.org/w/index.php?title=Zettelkasten&#38;oldid=1060558761</a>.</div>
 </div>
 

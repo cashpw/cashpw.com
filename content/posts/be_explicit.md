@@ -17,12 +17,6 @@ Prefer explicit, rather than implicit, writing. Explicit writing:
 Related: Define Abbreviations.
 
 
-## Bibliography {#bibliography}
-
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
-</div>
-
-
 ## Backlinks {#backlinks}
 
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

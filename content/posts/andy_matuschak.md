@@ -16,5 +16,6 @@ A "a software engineer, designer, and researcher" who, among other things:
 
 -   [Andy Matuschak | Evergreen Notes Should Be Densely Linked]({{< relref "EvergreenNotesShouldBeDenselyLinked.md" >}})
 -   [Andy Matuschak | Write Notes for Yourself by Default, Disregarding Audience]({{< relref "matuschak_andy_write_notes_for_yourself_by_default_disregarding_audience.md" >}})
+-   [Evergreen notes]({{< relref "evergreen_notes.md" >}})
 -   [Examples of Zettelkasten Notes]({{< relref "examples_of_zettelkasten_notes.md" >}})
 -   [Personal website]({{< relref "proj--blog.md" >}})

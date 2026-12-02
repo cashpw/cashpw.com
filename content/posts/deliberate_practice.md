@@ -45,7 +45,7 @@ slug = "a1d74568-61f0-4a01-8aab-184d1b7a9752"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Chin, Cedric. 2019. “The Problems with Deliberate Practice.” Commonplace - The Commoncog Blog. January 29, 2019. <a href="https://commoncog.com/blog/the-problems-with-deliberate-practice/">https://commoncog.com/blog/the-problems-with-deliberate-practice/</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_2"></a>Eliason, Nat. n.d. “Peak by Anders Ericsson and Robert Pool: Summary, Notes and Lessons.” Nat Eliason. Accessed June 7, 2023. <a href="https://www.nateliason.com/notes/peak-anders-ericsson-robert-pool">https://www.nateliason.com/notes/peak-anders-ericsson-robert-pool</a>.</div>
   <div class="csl-entry"><a id="citeproc_bib_item_3"></a>“Practice (Learning Method).” 2023. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=Practice_(learning_method)&oldid=1144600358#Deliberate_practice">https://en.wikipedia.org/w/index.php?title=Practice_(learning_method)&#38;oldid=1144600358#Deliberate_practice</a>.</div>

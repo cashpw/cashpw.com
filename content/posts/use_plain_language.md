@@ -20,12 +20,6 @@ slug = "d65fac7a-c0e4-4f53-95f2-71d7343dc0cf"
 -   [Five sentences]({{< relref "FiveSentences.md" >}})
 
 
-## Bibliography {#bibliography}
-
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
-</div>
-
-
 ## Backlinks {#backlinks}
 
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

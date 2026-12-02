@@ -4,7 +4,6 @@ author = ["Cash Prokop-Weaver"]
 date = 2022-02-07T17:05:00-08:00
 lastmod = 2026-01-04T21:04:00-08:00
 tags = ["quote"]
-categories = ["quote"]
 draft = false
 slug = "3e310bff-729b-429b-9e10-769422c75561"
 +++
@@ -20,7 +19,7 @@ slug = "3e310bff-729b-429b-9e10-769422c75561"
 
 ## Bibliography {#bibliography}
 
-<style>.csl-entry{text-indent: -1.5em; margin-left: 1.5em;}</style><div class="csl-bib-body">
+<div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Provost, Gary. 2014. <i>100 Ways to Improve Your Writing</i>. New York: Signet.</div>
 </div>
 
