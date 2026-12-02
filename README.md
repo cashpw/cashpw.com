@@ -30,7 +30,7 @@ npm run test:visual:update
 | Path | Ownership | Purpose |
 | :--- | :--- | :--- |
 | `content/_index.md` | Hand-maintained | Home page prose and recommended post links (`relref`). |
-| `config.yml`, `layouts/` | Hand-maintained | Site configuration, `module.mounts` image pipeline, and partial overrides (`layouts/partials/toc.html`). |
+| `config.yml` | Hand-maintained | Site configuration and `module.mounts` image pipeline. |
 | `package.json`, `scripts/visual-test.mjs`, `tests/visual/goldens/` | Hand-maintained | Build/test scripts, zero-dep CDP screenshot + DOM invariant harness, and baseline PNG goldens. |
 | `static/` (7 root icons/manifest) | Hand-maintained | Favicons, touch icons, and `site.webmanifest`. |
 | `content/posts/*.md`, `static/ox-hugo/` | Generated | Exported from `:public:` Org notes by `cashpw-blog` (`~/proj/dotfiles/scripts/blog-export`). |

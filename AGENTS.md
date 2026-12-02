@@ -5,7 +5,7 @@ Static Hugo site deployed to `https://cashpw.com` from `main` via GitHub Pages.
 ## Generated vs. hand-maintained files
 
 -   **Generated (do not hand-edit)**: `content/posts/*.md` and `static/ox-hugo/*` are produced and pruned by `~/proj/dotfiles/config/doom/lisp/cashpw-blog.el`. Manual edits here are overwritten on the next export.
--   **Hand-maintained**: `content/_index.md`, `config.yml`, `package.json`, `layouts/partials/toc.html`, `scripts/visual-test.mjs`, `tests/visual/goldens/`, `.github/workflows/gh-pages.yml`, `CNAME`, and the 7 root icon/manifest files in `static/` (`favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `android-chrome-192x192.png`, `android-chrome-512x512.png`, `site.webmanifest`).
+-   **Hand-maintained**: `content/_index.md`, `config.yml`, `package.json`, `scripts/visual-test.mjs`, `tests/visual/goldens/`, `.github/workflows/gh-pages.yml`, `CNAME`, and the 7 root icon/manifest files in `static/` (`favicon.ico`, `favicon-16x16.png`, `favicon-32x32.png`, `apple-touch-icon.png`, `android-chrome-192x192.png`, `android-chrome-512x512.png`, `site.webmanifest`).
 -   **Image pipeline (`module.mounts`)**: `config.yml` excludes `/ox-hugo/**` from `static` (`! /ox-hugo/**` before `**`, required by Hugo v0.153+ top-down `files` matching) and mounts `static/ox-hugo` to `assets/ox-hugo` so `figure.html` emits WebP + resized fallbacks without copying raw source images into `public/ox-hugo/`.
 -   **Privacy fence**: Public GitHub repository. Keep repo-local identity set to `Cash Prokop-Weaver <cashbweaver@gmail.com>` and never commit private note UUIDs, work references, or non-personal email addresses.
 

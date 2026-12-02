@@ -42,6 +42,7 @@ params:
   hideAuthor: true
   mainSections: ["posts"]
   toc: true
+  tocIgnoreHeadings: ["Bibliography", "Backlinks"]
   hideTags: true
 
 markup:
