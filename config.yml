@@ -12,11 +12,30 @@ minify:
   disableXML: true
   minifyOutput: true
 
+module:
+  mounts:
+    - source: archetypes
+      target: archetypes
+    - source: content
+      target: content
+    - source: layouts
+      target: layouts
+    - source: static
+      target: static
+      files:
+        - '! /ox-hugo/**'
+        - '**'
+    - source: static/ox-hugo
+      target: assets/ox-hugo
+
 outputs:
   home:
     - HTML
     - RSS
 params:
+  description: Personal website, notes, and digital garden of Cash Prokop-Weaver.
+  favicon: /favicon.ico
+  touchicon: /apple-touch-icon.png
   # hugo-tufte
   # showPoweredBy: true
   showPostsOnHome: "list"

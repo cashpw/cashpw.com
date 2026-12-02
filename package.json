@@ -1,0 +1,10 @@
+{
+  "name": "cashpw-com",
+  "private": true,
+  "scripts": {
+    "build": "hugo --gc --minify --panicOnWarning",
+    "serve": "hugo server -D",
+    "test:visual": "node scripts/visual-test.mjs",
+    "test:visual:update": "node scripts/visual-test.mjs --update"
+  }
+}
