@@ -96,7 +96,7 @@ This reads similarly to me as saying that someone should recover without crutche
 >     It took working with John Carmack and other high productivity programmers and admitting that they were way more productive than me before I really understood how much more productive I could be.  In other words, if you don't admit it's something worth improving, then obviously you're not going to search for a solution, and if that's the case, you should go here or here.
 > 2.  Give a shit
 >
->     Originally I called this "develop a sense of urgency" [Be fast], but really it's just about caring about getting your work done [You should care about things].  It doesn't even matter what you specifically care about!  It can be your professional image, your product, your team, your customers, whatever.  You just have to care about something that will drive you to getting things done, because if you don't, apathy will occupy that void.
+>     Originally I called this "develop a sense of urgency" [[Be fast]({{< relref "be_fast.md" >}})], but really it's just about caring about getting your work done [You should care about things].  It doesn't even matter what you specifically care about!  It can be your professional image, your product, your team, your customers, whatever.  You just have to care about something that will drive you to getting things done, because if you don't, apathy will occupy that void.
 > 3.  Minimize uncertainty
 >
 >     In another blog article, Productivity vs. Uncertainty and Apathy, I talk about how poorly defined goals can lead to poor productivity.  If it's unclear what you need to get done today, then there's a reasonable chance you won't actually do anything today.

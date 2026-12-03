@@ -12,4 +12,5 @@ Writing is akin to programming in that it scales solutions to problems beyond wh
 
 ## Backlinks {#backlinks}
 
+-   [The last 10%]({{< relref "after_the_finish_line.md" >}})
 -   [Write to share]({{< relref "write_to_share.md" >}})

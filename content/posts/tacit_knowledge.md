@@ -24,5 +24,8 @@ slug = "d636dfa7-428d-457c-8db6-15fa61e03bef"
 ## Backlinks {#backlinks}
 
 -   [Cedric Chin | Expertise Is 'Just' Pattern Matching]({{< relref "chinExpertiseJustPatternMatching2020.md" >}})
+-   [Design document]({{< relref "design_document.md" >}})
 -   [Explicit knowledge]({{< relref "explicit_knowledge.md" >}})
 -   [How to become an expert]({{< relref "how_to_become_an_expert.md" >}})
+-   [Triage (Project management)]({{< relref "triage_decision_making.md" >}})
+-   [Work on the right thing]({{< relref "work_on_the_right_thing.md" >}})
