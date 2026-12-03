@@ -6,6 +6,7 @@
 <a href=#select-prompt class=heading-anchor aria-label="Link to section">#</a></h2><div class=highlight><pre tabindex=0 style=color:#cad3f5;background-color:#24273a;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-emacs-lisp data-lang=emacs-lisp><span style=display:flex><span>(<span style=color:#91d7e3>defun</span> <span style=color:#f4dbd6>strip-ansi-chars</span> (<span style=color:#f4dbd6>str</span>)
 </span></span><span style=display:flex><span>  <span style=color:#a6da95>&#34;Remove ansi escape characters from STR.
 </span></span></span><span style=display:flex><span><span style=color:#a6da95>Source: https://old.reddit.com/r/emacs/comments/18xaakz/remove_ansi_escape_sequences_from_shell_process/kgdr9zi/&#34;</span>
+</span></span><span style=display:flex><span>  (<span style=color:#91d7e3>require</span> <span style=color:#a6da95>&#39;ansi-color</span>)
 </span></span><span style=display:flex><span>  (<span style=color:#91d7e3>let</span> ((<span style=color:#f4dbd6>clean-str</span> (<span style=color:#f4dbd6>ansi-color-apply</span> <span style=color:#f4dbd6>str</span>)))
 </span></span><span style=display:flex><span>    (<span style=color:#8aadf4>set-text-properties</span> <span style=color:#f5a97f>0</span> (<span style=color:#8aadf4>length</span> <span style=color:#f4dbd6>clean-str</span>) <span style=color:#eed49f>nil</span> <span style=color:#f4dbd6>clean-str</span>)
 </span></span><span style=display:flex><span>    <span style=color:#f4dbd6>clean-str</span>))
@@ -16,23 +17,29 @@
 </span></span><span style=display:flex><span>
 </span></span><span style=display:flex><span>(<span style=color:#91d7e3>defun</span> <span style=color:#f4dbd6>llm-prompts-select-prompt</span> (<span style=color:#c6a0f6>&amp;optional</span> <span style=color:#f4dbd6>prompt</span>)
 </span></span><span style=display:flex><span>  <span style=color:#a6da95>&#34;Return appropriate llm system prompt for given PROMPT.&#34;</span>
-</span></span><span style=display:flex><span>  (<span style=color:#91d7e3>if</span> (<span style=color:#8aadf4>&gt;</span> <span style=color:#f5a97f>1000</span> (<span style=color:#8aadf4>length</span> <span style=color:#f4dbd6>prompt</span>))
-</span></span><span style=display:flex><span>      (<span style=color:#91d7e3>progn</span>
-</span></span><span style=display:flex><span>        (<span style=color:#8aadf4>message</span> <span style=color:#a6da95>&#34;Skipping prompt selection due to prompt length. Using default prompt.&#34;</span>)
-</span></span><span style=display:flex><span>        <span style=color:#f4dbd6>llm-prompts-prompt--code</span>)
-</span></span><span style=display:flex><span>    (<span style=color:#8aadf4>message</span> <span style=color:#a6da95>&#34;Selecting best system prompt...&#34;</span>)
-</span></span><span style=display:flex><span>    (<span style=color:#91d7e3>let*</span>
-</span></span><span style=display:flex><span>        ((<span style=color:#f4dbd6>prompt</span>
-</span></span><span style=display:flex><span>          (<span style=color:#91d7e3>or</span> <span style=color:#f4dbd6>prompt</span>
-</span></span><span style=display:flex><span>              (<span style=color:#91d7e3>with-current-buffer</span> (<span style=color:#f4dbd6>gptel--create-prompt-buffer</span> (<span style=color:#8aadf4>point</span>))
-</span></span><span style=display:flex><span>                (<span style=color:#8aadf4>buffer-substring-no-properties</span> (<span style=color:#8aadf4>point-min</span>) (<span style=color:#8aadf4>point-max</span>)))))
-</span></span><span style=display:flex><span>         (<span style=color:#f4dbd6>response</span>
-</span></span><span style=display:flex><span>          (<span style=color:#f4dbd6>s-trim</span>
-</span></span><span style=display:flex><span>           (<span style=color:#f4dbd6>strip-ollama-progress-spinner</span>
-</span></span><span style=display:flex><span>            (<span style=color:#f4dbd6>strip-ansi-chars</span>
-</span></span><span style=display:flex><span>             (<span style=color:#f4dbd6>shell-command-to-string</span>
+</span></span><span style=display:flex><span>  (<span style=color:#91d7e3>let</span> ((<span style=color:#f4dbd6>prompt</span>
+</span></span><span style=display:flex><span>         (<span style=color:#91d7e3>or</span> <span style=color:#f4dbd6>prompt</span>
+</span></span><span style=display:flex><span>             (<span style=color:#91d7e3>if</span> (<span style=color:#91d7e3>and</span> (<span style=color:#91d7e3>require</span> <span style=color:#a6da95>&#39;gptel</span> <span style=color:#eed49f>nil</span> <span style=color:#eed49f>t</span>)
+</span></span><span style=display:flex><span>                      (<span style=color:#8aadf4>fboundp</span> <span style=color:#a6da95>&#39;gptel--create-prompt-buffer</span>))
+</span></span><span style=display:flex><span>                 (<span style=color:#91d7e3>let</span> ((<span style=color:#f4dbd6>buf</span> (<span style=color:#f4dbd6>gptel--create-prompt-buffer</span> (<span style=color:#8aadf4>point</span>))))
+</span></span><span style=display:flex><span>                   (<span style=color:#91d7e3>unwind-protect</span>
+</span></span><span style=display:flex><span>                       (<span style=color:#91d7e3>with-current-buffer</span> <span style=color:#f4dbd6>buf</span>
+</span></span><span style=display:flex><span>                         (<span style=color:#8aadf4>buffer-substring-no-properties</span> (<span style=color:#8aadf4>point-min</span>) (<span style=color:#8aadf4>point-max</span>)))
+</span></span><span style=display:flex><span>                     (<span style=color:#91d7e3>when</span> (<span style=color:#8aadf4>buffer-live-p</span> <span style=color:#f4dbd6>buf</span>)
+</span></span><span style=display:flex><span>                       (<span style=color:#8aadf4>kill-buffer</span> <span style=color:#f4dbd6>buf</span>))))
+</span></span><span style=display:flex><span>               (<span style=color:#8aadf4>buffer-substring-no-properties</span> (<span style=color:#8aadf4>point-min</span>) (<span style=color:#8aadf4>point</span>))))))
+</span></span><span style=display:flex><span>    (<span style=color:#91d7e3>cond</span>
+</span></span><span style=display:flex><span>     ((<span style=color:#f4dbd6>string-empty-p</span> (<span style=color:#f4dbd6>string-trim</span> <span style=color:#f4dbd6>prompt</span>))
+</span></span><span style=display:flex><span>      (<span style=color:#f4dbd6>cashpw/log</span> <span style=color:#a6da95>&#34;Using default system prompt.&#34;</span>)
+</span></span><span style=display:flex><span>      <span style=color:#f4dbd6>llm-prompts-prompt--default</span>)
+</span></span><span style=display:flex><span>     ((<span style=color:#8aadf4>&gt;</span> (<span style=color:#8aadf4>length</span> <span style=color:#f4dbd6>prompt</span>) <span style=color:#f5a97f>1000</span>)
+</span></span><span style=display:flex><span>      (<span style=color:#f4dbd6>cashpw/log</span> <span style=color:#a6da95>&#34;Skipping prompt selection due to prompt length. Using default system prompt.&#34;</span>)
+</span></span><span style=display:flex><span>      <span style=color:#f4dbd6>llm-prompts-prompt--default</span>)
+</span></span><span style=display:flex><span>     (<span style=color:#eed49f>t</span>
+</span></span><span style=display:flex><span>      (<span style=color:#f4dbd6>cashpw/log</span> <span style=color:#a6da95>&#34;Selecting best system prompt...&#34;</span>)
+</span></span><span style=display:flex><span>      (<span style=color:#91d7e3>let*</span> ((<span style=color:#f4dbd6>classifier-prompt</span>
 </span></span><span style=display:flex><span>              (<span style=color:#8aadf4>format</span>
-</span></span><span style=display:flex><span>               <span style=color:#a6da95>&#34;ollama run qwen3:0.6b --hidethinking \&#34;Determine whether the following text is related to programming and coding or not. Response with either &#39;code&#39; when the text is about programming and &#39;general&#39; otherwise.
+</span></span><span style=display:flex><span>               <span style=color:#a6da95>&#34;Determine whether the following text is related to programming and coding or not. Respond with either &#39;code&#39; when the text is about programming and &#39;general&#39; otherwise.
 </span></span></span><span style=display:flex><span><span style=color:#a6da95>
 </span></span></span><span style=display:flex><span><span style=color:#a6da95>Example: Write a function in Python to add two numbers.
 </span></span></span><span style=display:flex><span><span style=color:#a6da95>Response: code
@@ -42,13 +49,29 @@
 </span></span></span><span style=display:flex><span><span style=color:#a6da95>
 </span></span></span><span style=display:flex><span><span style=color:#a6da95>Categorize this:
 </span></span></span><span style=display:flex><span><span style=color:#a6da95>
-</span></span></span><span style=display:flex><span><span style=color:#a6da95>%s\&#34;&#34;</span> <span style=color:#f4dbd6>prompt</span>)))))))
-</span></span><span style=display:flex><span>      (<span style=color:#91d7e3>cond</span>
-</span></span><span style=display:flex><span>       ((<span style=color:#f4dbd6>string=</span> <span style=color:#f4dbd6>response</span> <span style=color:#a6da95>&#34;code&#34;</span>)
-</span></span><span style=display:flex><span>        (<span style=color:#f4dbd6>cashpw/log</span> <span style=color:#a6da95>&#34;Using code system prompt.&#34;</span>)
-</span></span><span style=display:flex><span>        <span style=color:#f4dbd6>llm-prompts-prompt--code</span>)
-</span></span><span style=display:flex><span>       (<span style=color:#eed49f>t</span>
-</span></span><span style=display:flex><span>        (<span style=color:#f4dbd6>cashpw/log</span> <span style=color:#a6da95>&#34;Using default system prompt.&#34;</span>)
-</span></span><span style=display:flex><span>        <span style=color:#f4dbd6>llm-prompts-prompt--default</span>)))))
+</span></span></span><span style=display:flex><span><span style=color:#a6da95>%s&#34;</span>
+</span></span><span style=display:flex><span>               <span style=color:#f4dbd6>prompt</span>))
+</span></span><span style=display:flex><span>             (<span style=color:#f4dbd6>ollama-exec</span> (<span style=color:#f4dbd6>executable-find</span> <span style=color:#a6da95>&#34;ollama&#34;</span>))
+</span></span><span style=display:flex><span>             (<span style=color:#f4dbd6>response</span>
+</span></span><span style=display:flex><span>              (<span style=color:#91d7e3>when</span> <span style=color:#f4dbd6>ollama-exec</span>
+</span></span><span style=display:flex><span>                (<span style=color:#91d7e3>with-temp-buffer</span>
+</span></span><span style=display:flex><span>                  (<span style=color:#91d7e3>let</span> ((<span style=color:#f4dbd6>status</span> (<span style=color:#91d7e3>condition-case</span> <span style=color:#eed49f>nil</span>
+</span></span><span style=display:flex><span>                                    (<span style=color:#8aadf4>call-process</span>
+</span></span><span style=display:flex><span>                                     <span style=color:#f4dbd6>ollama-exec</span> <span style=color:#eed49f>nil</span> <span style=color:#eed49f>t</span> <span style=color:#eed49f>nil</span>
+</span></span><span style=display:flex><span>                                     <span style=color:#a6da95>&#34;run&#34;</span> <span style=color:#a6da95>&#34;qwen3:0.6b&#34;</span> <span style=color:#a6da95>&#34;--hidethinking&#34;</span>
+</span></span><span style=display:flex><span>                                     <span style=color:#f4dbd6>classifier-prompt</span>)
+</span></span><span style=display:flex><span>                                  (<span style=color:#f5a97f>error</span> <span style=color:#eed49f>nil</span>))))
+</span></span><span style=display:flex><span>                    (<span style=color:#91d7e3>when</span> (<span style=color:#8aadf4>eql</span> <span style=color:#f4dbd6>status</span> <span style=color:#f5a97f>0</span>)
+</span></span><span style=display:flex><span>                      (<span style=color:#8aadf4>downcase</span>
+</span></span><span style=display:flex><span>                       (<span style=color:#f4dbd6>string-trim</span>
+</span></span><span style=display:flex><span>                        (<span style=color:#f4dbd6>strip-ollama-progress-spinner</span>
+</span></span><span style=display:flex><span>                         (<span style=color:#f4dbd6>strip-ansi-chars</span> (<span style=color:#8aadf4>buffer-string</span>)))))))))))
+</span></span><span style=display:flex><span>        (<span style=color:#91d7e3>cond</span>
+</span></span><span style=display:flex><span>         ((<span style=color:#f4dbd6>string=</span> <span style=color:#f4dbd6>response</span> <span style=color:#a6da95>&#34;code&#34;</span>)
+</span></span><span style=display:flex><span>          (<span style=color:#f4dbd6>cashpw/log</span> <span style=color:#a6da95>&#34;Using code system prompt.&#34;</span>)
+</span></span><span style=display:flex><span>          <span style=color:#f4dbd6>llm-prompts-prompt--code</span>)
+</span></span><span style=display:flex><span>         (<span style=color:#eed49f>t</span>
+</span></span><span style=display:flex><span>          (<span style=color:#f4dbd6>cashpw/log</span> <span style=color:#a6da95>&#34;Using default system prompt.&#34;</span>)
+</span></span><span style=display:flex><span>          <span style=color:#f4dbd6>llm-prompts-prompt--default</span>)))))))
 </span></span></code></pre></div><h2 id=backlinks>Backlinks
 <a href=#backlinks class=heading-anchor aria-label="Link to section">#</a></h2><ul><li><a href=/posts/7cea1ff0-b920-4927-a0f5-8047aff0b777/>How to use LLMs</a></li></ul></section></article></main></body></html>
