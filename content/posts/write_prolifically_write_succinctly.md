@@ -2,10 +2,12 @@
 title = "Write prolifically, write succinctly"
 author = ["Cash Prokop-Weaver"]
 date = 2022-01-17T07:28:00-08:00
-lastmod = 2026-01-04T21:13:00-08:00
+lastmod = 2026-12-03T08:40:00-08:00
 draft = false
 slug = "d077ef5b-766b-4239-a40f-f775e101e185"
 +++
+
+Aim for lots of short notes instead of a few exhaustive essays. Keeping each piece small lowers the hurdle to start writing, forces you to distill what actually matters, and makes it much easier for someone else to finish reading.
 
 > I read two different posts ([(<a href="#citeproc_bib_item_3">“Write More, but Shorter” n.d.</a>), (<a href="#citeproc_bib_item_1">Crittenden 2020</a>)]) recently, both of which can be summed up as: write more, but less.
 >
@@ -31,4 +33,5 @@ slug = "d077ef5b-766b-4239-a40f-f775e101e185"
 
 ## Backlinks {#backlinks}
 
+-   [How I write notes]({{< relref "how_i_write_notes.md" >}})
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

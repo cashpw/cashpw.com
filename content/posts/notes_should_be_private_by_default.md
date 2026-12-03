@@ -13,4 +13,6 @@ I prefer notes in my [personal knowledge management]({{< relref "personal_knowle
 ## Backlinks {#backlinks}
 
 -   [Hide private links in blog posts]({{< relref "hide_private_links_on_blog.md" >}})
+-   [How I write notes]({{< relref "how_i_write_notes.md" >}})
 -   [Personal website]({{< relref "proj--blog.md" >}})
+-   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

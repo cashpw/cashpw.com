@@ -72,3 +72,4 @@ Perhaps there's a way to get around this in Hugo. I opted to move up a layer and
 ## Backlinks {#backlinks}
 
 -   [Personal website]({{< relref "proj--blog.md" >}})
+-   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

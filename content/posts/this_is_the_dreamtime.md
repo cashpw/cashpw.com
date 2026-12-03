@@ -2,7 +2,7 @@
 title = "Dreamtime"
 author = ["Cash Prokop-Weaver"]
 date = 2022-09-26T19:22:00-07:00
-lastmod = 2026-07-23T21:36:00-07:00
+lastmod = 2026-12-03T08:40:00-08:00
 draft = false
 slug = "4d1a0eba-1f0f-4634-b574-6d66b7afa9b8"
 +++
@@ -28,11 +28,6 @@ Dreamtime starts when something new happens or is discovered which changes the q
 > Yet even these differences [between modern humans and our decendents] will pale relative to one huge difference: our lives are far more dominated by consequential delusions: wildly false beliefs and non-adaptive values that matter. While our descendants may explore delusion-dominated virtual realities, they will well understand that such things cannot be real, and don't much influence history. In contrast, we live in the brief but important "dreamtime" when delusions drove history. Our descendants will remember our era as the one where the human capacity to sincerely believe crazy non-adaptive things, and act on those beliefs, was dialed to the max"
 >
 > [Robin Hanson | This Is the Dream Time]({{< relref "robin_hanson_this_is_the_dream_time.md" >}})
-
-
-## Expand {#expand}
-
--   [This can't go on (2021)](https://www.cold-takes.com/this-cant-go-on/)
 
 
 ## Bibliography {#bibliography}

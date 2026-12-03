@@ -30,3 +30,8 @@ slug = "6037800d-34c3-4d62-a33b-3931d694f083"
 <div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Matuschak, Andy. n.d. “Evergreen Notes Should Be Densely Linked.” Andy’s working notes. Accessed February 22, 2022. <a href="https://notes.andymatuschak.org/z2HUE4ABbQjUNjrNemvkTCsLa1LPDRuwh1tXC">https://notes.andymatuschak.org/z2HUE4ABbQjUNjrNemvkTCsLa1LPDRuwh1tXC</a>.</div>
 </div>
+
+
+## Backlinks {#backlinks}
+
+-   [How I write notes]({{< relref "how_i_write_notes.md" >}})

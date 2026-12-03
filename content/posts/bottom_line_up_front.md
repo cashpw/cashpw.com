@@ -2,10 +2,12 @@
 title = "Bottom line up front"
 author = ["Cash Prokop-Weaver"]
 date = 2024-03-03T10:54:00-08:00
-lastmod = 2026-01-04T21:12:00-08:00
+lastmod = 2026-12-03T08:40:00-08:00
 draft = false
 slug = "06a9a5fb-36db-42f7-841d-96f365aad3e7"
 +++
+
+Put your conclusion in the first sentence, then spend the rest of the message explaining why. Most readers skim or stop early, so burying your ask or decision at the bottom wastes their time and yours.
 
 > BLUF (bottom line up front) is the practice of beginning a message with its key information (the "bottom line"). This provides the reader with the most important information first.
 >

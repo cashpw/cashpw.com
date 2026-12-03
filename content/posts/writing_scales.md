@@ -8,3 +8,8 @@ slug = "53ea2468-bd6b-4a1e-a18e-daa7ac4dd5d0"
 +++
 
 Writing is akin to programming in that it scales solutions to problems beyond what one person can do. Your words can guide more people through a process, or teach a new concept, etc, than you can directly.
+
+
+## Backlinks {#backlinks}
+
+-   [Write to share]({{< relref "write_to_share.md" >}})

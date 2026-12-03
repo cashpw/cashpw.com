@@ -42,3 +42,4 @@ I also notice that the author [includes (sometimes long) relevant quotes from li
 ## Backlinks {#backlinks}
 
 -   [Large quotes are okay]({{< relref "large_quotes_are_okay.md" >}})
+-   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

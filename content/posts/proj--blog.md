@@ -2,7 +2,7 @@
 title = "Personal website"
 author = ["Cash Prokop-Weaver"]
 date = 2025-11-22T11:22:00-08:00
-lastmod = 2026-09-01T05:18:00-07:00
+lastmod = 2026-12-03T08:42:00-08:00
 tags = ["project"]
 draft = false
 slug = "21336625-aab6-421f-98c8-988538fc0846"
@@ -137,7 +137,7 @@ The derived `'cashpw-hugo` backend in `lisp/cashpw-blog.el` transcodes `epigraph
 
 ### Backlinks {#backlinks}
 
-Backlinks are computed directly from disk during blog export in `lisp/cashpw-blog.el`. The scanner collects outgoing `[[id:...]]` links outside `:noexport:` and `:FC_ALGO:` subtrees from `:public:` notes, deduplicates and sorts them deterministically by source title, and appends a `* Backlinks` section in a temporary export buffer (never mutating the source note).
+Backlinks are computed directly from disk during blog export in `lisp/cashpw-blog.el`. The scanner collects outgoing `[[id:...]]` links and unstyled single-key `[cite:@key]` citations outside `:noexport:` and `:FC_ALGO:` subtrees from `:public:` notes, deduplicates and sorts them deterministically by source title, and appends a `* Backlinks` section in a temporary export buffer (never mutating the source note).
 
 ```emacs-lisp
 ;; Excerpt from lisp/cashpw-blog.el (`cashpw-blog--prepare-export-buffer'):
@@ -193,3 +193,8 @@ I have dedicated notes for some citations and prefer to replace the usual biblio
 <div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>“Line Length.” 2025. In <i>Wikipedia</i>. <a href="https://en.wikipedia.org/w/index.php?title=Line_length&oldid=1326290342">https://en.wikipedia.org/w/index.php?title=Line_length&#38;oldid=1326290342</a>.</div>
 </div>
+
+
+## Backlinks {#backlinks}
+
+-   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})
