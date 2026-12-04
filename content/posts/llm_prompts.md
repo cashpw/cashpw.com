@@ -38,4 +38,4 @@ Based on [fabric's extract-wisdom prompt](https://github.com/danielmiessler/fabr
 ## Backlinks {#backlinks}
 
 -   [Dynamic LLM system prompt]({{< relref "dynamic_llm_system_prompt.md" >}})
--   [How I use LLMs]({{< relref "how_i_use_llms.md" >}})
+-   [How I use agents]({{< relref "how_i_use_agents.md" >}})

@@ -17,5 +17,5 @@ I've written over 4000 notes{{< sidenote >}}Some of which are published here and
 
 -   [How to become an expert]({{< relref "how_to_become_an_expert.md" >}})
 -   [Spaced repetition]({{< relref "spaced_repetition.md" >}})
--   [How I use LLMs]({{< relref "how_i_use_llms.md" >}})
+-   [How I use agents]({{< relref "how_i_use_agents.md" >}})
 

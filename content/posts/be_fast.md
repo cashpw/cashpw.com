@@ -53,3 +53,4 @@ Let's say you're trying to improve two recipes: (1) a slow-cook lasagna which ta
 ## Backlinks {#backlinks}
 
 -   [Smart guy productivity pitfalls]({{< relref "smart_guy_productivity_pitfalls.md" >}})
+-   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

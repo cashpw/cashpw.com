@@ -34,3 +34,4 @@ The gap between a person's ability to recognize "good" work and their ability to
 ## Backlinks {#backlinks}
 
 -   [Get good]({{< relref "get_good.md" >}})
+-   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

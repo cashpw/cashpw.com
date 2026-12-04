@@ -2,7 +2,7 @@
 title = "Milan Griffes | (A)"
 author = ["Cash Prokop-Weaver"]
 date = 2022-02-06T13:12:00-08:00
-lastmod = 2026-01-04T21:13:00-08:00
+lastmod = 2026-12-04T11:03:00-08:00
 tags = ["reference"]
 draft = false
 slug = "18745aec-fcd1-4dd5-a55f-73fdc409aacb"

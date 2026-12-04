@@ -43,3 +43,4 @@ See [Smart guy productivity pitfalls]({{< relref "smart_guy_productivity_pitfall
 ## Backlinks {#backlinks}
 
 -   [How to become an expert]({{< relref "how_to_become_an_expert.md" >}})
+-   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

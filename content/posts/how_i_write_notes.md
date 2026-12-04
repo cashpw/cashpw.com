@@ -2,7 +2,7 @@
 title = "How I write notes"
 author = ["Cash Prokop-Weaver"]
 date = 2021-12-27T20:21:00-08:00
-lastmod = 2026-12-03T08:41:00-08:00
+lastmod = 2026-12-03T10:28:00-08:00
 draft = false
 slug = "5140bc26-825e-4e26-aec6-3738a5fe2ab1"
 +++
@@ -33,6 +33,7 @@ I also cross-link while drafting rather than saving links for a footer list. Wea
 2.  Lead with a concrete example instead of an abstract summary, and write 1 to 3 sentences of your own synthesis above any long `#+begin_quote` block.
 3.  Move margin asides into brief bottom `[fn:1]` footnotes under `* Footnotes` and check that every `id:` link and `[cite:@...]` key resolves cleanly.
 4.  Check that other `:public:` notes (or an index page) link here so the published post isn't an isolated stub.
+5.  Review any agent-drafted blocks (`# [agent-added]`) and file options (`#+agent_draft:`) and remove those markers before publishing. The blog exporter blocks `:public:` notes automatically if you leave them behind, while `# @agent:` margin notes stay private in Org comments.
 
 
 ## Backlinks {#backlinks}

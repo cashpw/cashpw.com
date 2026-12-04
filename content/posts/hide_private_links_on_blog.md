@@ -73,3 +73,4 @@ Perhaps there's a way to get around this in Hugo. I opted to move up a layer and
 
 -   [Personal website]({{< relref "proj--blog.md" >}})
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})
+-   [Use agents as copy editors]({{< relref "use_agents_as_copy_editors.md" >}})
