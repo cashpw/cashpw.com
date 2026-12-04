@@ -25,6 +25,7 @@ Like the rest of my [agent setup]({{< relref "how_i_use_agents.md" >}}), this th
 
 ## Backlinks {#backlinks}
 
+-   [Agent prompts and skills]({{< relref "agent_prompts_and_skills.md" >}})
 -   [How I use agents]({{< relref "how_i_use_agents.md" >}})
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})
 -   [The bitter lesson]({{< relref "bitter_lesson.md" >}})

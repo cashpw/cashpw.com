@@ -160,6 +160,7 @@ Backlinks are the backbone of a powerful [zettelkasten]({{< relref "Zettelkasten
 
 ## Backlinks {#backlinks}
 
+-   [Agent prompts and skills]({{< relref "agent_prompts_and_skills.md" >}})
 -   [Edit writing with agents]({{< relref "edit_writing_with_agents.md" >}})
 -   [How I use agents]({{< relref "how_i_use_agents.md" >}})
 -   [How I write notes]({{< relref "how_i_write_notes.md" >}})

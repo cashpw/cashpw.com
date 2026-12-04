@@ -2,7 +2,7 @@
 title = "Personal website"
 author = ["Cash Prokop-Weaver"]
 date = 2025-11-22T11:22:00-08:00
-lastmod = 2026-12-03T08:42:00-08:00
+lastmod = 2026-12-04T13:32:00-08:00
 tags = ["project"]
 draft = false
 slug = "21336625-aab6-421f-98c8-988538fc0846"

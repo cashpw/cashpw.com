@@ -16,5 +16,6 @@ It's tempting to point an agent at the whole checklist anyway because writing pr
 
 ## Backlinks {#backlinks}
 
+-   [Agent prompts and skills]({{< relref "agent_prompts_and_skills.md" >}})
 -   [How I use agents]({{< relref "how_i_use_agents.md" >}})
 -   [Use agents as copy editors]({{< relref "use_agents_as_copy_editors.md" >}})
