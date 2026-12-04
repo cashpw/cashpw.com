@@ -2,14 +2,14 @@
 title = "Use agents to simplify writing"
 author = ["Cash Prokop-Weaver"]
 date = 2026-12-03T15:20:00-08:00
-lastmod = 2026-12-04T11:48:00-08:00
+lastmod = 2026-12-04T12:17:00-08:00
 draft = false
 slug = "bd338314-64b6-4fae-9d34-46888c972ce8"
 +++
 
 Subtraction needs a cold context window. An agent that just helped you expand or polish a draft stays attached to its own words. Hand the finished text to a fresh session whose only job is cutting dead weight and bloat jumps off the page{{< sidenote >}}Distance kills your attachment to clever phrasing, the same reason letting a draft sit in a drawer before cutting works.{{< /sidenote >}}.
 
-This pass is strictly subtractive: no new claims, examples, or restructuring (return `NO_CHANGES` if a draft is already tight). Part of my [agent editing workflow]({{< relref "edit_writing_with_agents.md" >}}); like content and copy editing, this pass is a [temporary model-adapted layer]({{< relref "bitter_lesson.md" >}}) built over my durable [writing style guide]({{< relref "writing_style_guide.md" >}}).
+This pass is strictly subtractive: no new claims, examples, or restructuring (if a draft is already tight, change nothing). Part of my [agent editing workflow]({{< relref "edit_writing_with_agents.md" >}}); like content and copy editing, this pass is a [temporary model-adapted layer]({{< relref "bitter_lesson.md" >}}) built over my durable [writing style guide]({{< relref "writing_style_guide.md" >}}).
 
 
 ## Five cuts {#five-cuts}
@@ -32,7 +32,7 @@ An unanchored cut pass strips personality and nuance alongside filler. Preserve 
 
 <div class="prompt">
 
-Read this draft cold against my writing style guide and make strictly subtractive cuts: trim throat-clearing, redundant pairs, empty intensifiers, dead metaphors, and oversized footnotes. Add no new claims or examples, and keep candid voice, uncertainty bounds, multi-factor causes, and intentional mechanics intact. If it's already tight, return NO_CHANGES.
+Read this draft cold against my writing style guide and make strictly subtractive cuts: trim throat-clearing, redundant pairs, empty intensifiers, dead metaphors, and oversized footnotes. Add no new claims or examples, and keep candid voice, uncertainty bounds, multi-factor causes, and intentional mechanics intact. If it's already tight, change nothing.
 
 </div>
 

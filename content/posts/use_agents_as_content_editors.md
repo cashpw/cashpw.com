@@ -2,7 +2,7 @@
 title = "Use agents as content editors"
 author = ["Cash Prokop-Weaver"]
 date = 2026-12-03T15:20:00-08:00
-lastmod = 2026-12-04T11:48:00-08:00
+lastmod = 2026-12-04T12:17:00-08:00
 draft = false
 slug = "88aca5a6-99a6-4e59-b8cc-ec91b1b052ba"
 +++
@@ -31,7 +31,7 @@ Act as a content editor for this draft against my writing style guide without po
 1.  Novelty and obvious reader skepticisms (superficial, irrelevant, sloppy, implausible, or untrustworthy)
 2.  Missing context, unstated assumptions, rejected alternatives, and anything worth reordering or cutting
 3.  Real cross-links or tensions with neighboring notes
-4.  Keep feedback as advice unless I ask for inline edits; if I do, wrap new multi-sentence additions in `# [agent-added]` and `# [/agent-added]` comment fences
+4.  Keep feedback as advice unless I ask for inline edits; if I do, mark any proposed additions clearly for review
 
 </div>
 
