@@ -2,12 +2,12 @@
 title = "How I use agents"
 author = ["Cash Prokop-Weaver"]
 date = 2023-10-20T09:30:00-07:00
-lastmod = 2026-12-04T11:10:00-08:00
+lastmod = 2026-12-04T11:48:00-08:00
 draft = false
 slug = "7cea1ff0-b920-4927-a0f5-8047aff0b777"
 +++
 
-I use agents and LLMs as a fuzzy lookup tool, a sounding board, and an editorial partner --- not as a ghostwriter. Writing is still how I [think]({{< relref "writing_to_think.md" >}}), and outsourcing first drafts defeats the point (<a href="#citeproc_bib_item_1">Graham 2024</a>).
+I use agents and LLMs as a fuzzy lookup tool, a sounding board, and an editorial partner, not as a ghostwriter. Writing is still how I [think]({{< relref "writing_to_think.md" >}}), and outsourcing first drafts defeats the point (<a href="#citeproc_bib_item_1">Graham 2024</a>).
 
 Day to day, most of my usage falls into three buckets:
 
@@ -27,7 +27,7 @@ Version 1 runs purely through plain Org-mode notes read by interactive agents (p
 
 I'm deliberately holding off on extra automation and bulk note ingestion until v1 proves itself on real drafts:
 
--   Triage my reading-list backlog of saved writing essays and unread book drafts --- including _Refactoring English_ (<a href="#citeproc_bib_item_2">Lynch 2026</a>) and essays on openings, footnotes, and prose rhythm --- into atomic reference notes instead of summarizing half-read sources early.
+-   Triage my reading-list backlog of saved writing essays and unread book drafts (including _Refactoring English_ (<a href="#citeproc_bib_item_2">Lynch 2026</a>) and essays on openings, footnotes, and prose rhythm) into atomic reference notes instead of summarizing half-read sources early.
 -   Build a small Org-aware local style linter (masking drawers, blocks, citations, and `:noexport:` subtrees) to automate recurring mechanical checks once real edits show which rules catch bugs instead of noise.
 -   Add dedicated Emacs rewrite presets for content review, copy editing, and simplification if running the three stages manually starts feeling repetitive.
 

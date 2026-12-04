@@ -2,7 +2,7 @@
 title = "Style guide: Writing"
 author = ["Cash Prokop-Weaver"]
 date = 2022-02-05T13:12:00-08:00
-lastmod = 2026-12-04T11:10:00-08:00
+lastmod = 2026-12-04T11:48:00-08:00
 draft = false
 slug = "05911fff-a79b-4462-bf6d-a3cec4e1c9f2"
 +++
@@ -22,15 +22,15 @@ My voice shifts across four registers depending on the note:
 -   Concept notes open with a plain claim, definition, or cliché inversion ([Work smart and hard]({{< relref "work_smart_and_hard.md" >}})), ground it within a paragraph in a concrete example, weave `id:` links into ordinary grammar, and put a short synthesis above long quotes.
 -   Technical walkthroughs and postmortems state the problem upfront, put working `* Solution` ahead of candid `* Didn't work` attempts ([Hide private links in blog posts]({{< relref "hide_private_links_on_blog.md" >}})), keep rare earned `!` beats, and state explicit uncertainty bounds.
 -   Reference notes separate neutral `* Summary` from first-person `* Thoughts` and verbatim `* Notes` ([Milan Griffes | (A)]({{< relref "griffes.md" >}})).
--   Personal and meta essays allow brief origin framing, spaced `---` asides, parentheticals, wry sidenotes, and dense inline links ([Personal website]({{< relref "proj--blog.md" >}})).
+-   Personal and meta essays allow brief origin framing, occasional spaced `---` asides, parentheticals, wry sidenotes, and dense inline links ([Personal website]({{< relref "proj--blog.md" >}})).
 
 
 ### Voice, mechanics, and deviations {#voice-mechanics-and-deviations}
 
 Across all four registers, I [vary sentence length]({{< relref "this_sentence_has_five_words.md" >}}) so multi-clause arcs land against two- to six-word turns. A few habits depart deliberately from formal guides:
 
--   Lead with the claim, not an author's name --- put `[cite:@...]` inline after the claim and reserve `"<link to person>, <citation>"` for the bottom of `#+begin_quote` blocks.
--   Write spaced ASCII `---` in Org for asides (Hugo's Goldmark typographer still renders `---` into an HTML em-dash on the site) and `--` for ranges; never type raw Unicode em-dashes in `.org` files.
+-   Lead with the claim, not an author's name: put `[cite:@...]` inline after the claim and reserve `"<link to person>, <citation>"` for the bottom of `#+begin_quote` blocks.
+-   Keep spaced ASCII `---` rare: default to commas, colons, semicolons, parentheses, or shorter sentences, saving `---` for occasional conversational asides (Hugo's Goldmark typographer still renders `---` into an HTML em-dash on the site). Use `--` for ranges and never type raw Unicode em-dashes in `.org` files.
 -   Keep contractions (`I've`, `it's`), short `(parentheticals)` (including `(for example: ...)`), plain bullets, semicolons (`;`), rare earned `!`, shorthand `(s)` plurals (`dashboard(s)`), and [apostrophe-s after an s]({{< relref "apostrophe_s_even_after_an_s.md" >}}) ("Chris's car").
 -   Use `/italics/` for spoken stress, sparse `*bold*` for logical assertion or contrast (never `- *Bold:*` bullet walls), and `[fn:N]` sidenotes as structural off-ramps so caveats and exporter mechanics stay out of main paragraphs; keep `code` spans sparse outside walkthroughs.
 -   Keep exact uncertainty bounds (_as far as I can tell_, _in my opinion_). Never invent anecdotes, drift from the thesis, turn one example into a sole cause, or inject vague quantifiers (_plenty of_, _many_) and buzzwords.
@@ -133,7 +133,7 @@ Blog prose must survive without clicking links (<a href="#citeproc_bib_item_1">H
 
 ### Sidenotes (`fn:`) {#sidenotes--fn}
 
-Use bottom footnotes (`[fn:1]` under `* Footnotes`) for brief asides --- caveats, definitions, tool provenance, or short supporting quotes{{< sidenote >}}Inline `[fn::...]` also exports to sidenotes, though bottom `[fn:1]` keeps prose readable while editing.{{< /sidenote >}}. Aim for 1 short sentence or fragment (at most 1 to 3 sentences in one paragraph, no nested blocks or lists) and 1 to 2 per paragraph so margins don't collide. Never place `[fn:...]` in table headers or reuse labels, and keep core claims and primary `id:` links inline.
+Use bottom footnotes (`[fn:1]` under `* Footnotes`) for brief asides (caveats, definitions, tool provenance, or short supporting quotes){{< sidenote >}}Inline `[fn::...]` also exports to sidenotes, though bottom `[fn:1]` keeps prose readable while editing.{{< /sidenote >}}. Aim for 1 short sentence or fragment (at most 1 to 3 sentences in one paragraph, no nested blocks or lists) and 1 to 2 per paragraph so margins don't collide. Never place `[fn:...]` in table headers or reuse labels, and keep core claims and primary `id:` links inline.
 
 
 ### Tables, images, and synthesis framing {#tables-images-and-synthesis-framing}

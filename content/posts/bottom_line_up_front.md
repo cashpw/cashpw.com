@@ -24,4 +24,3 @@ Put your conclusion in the first sentence, then spend the rest of the message ex
 ## Backlinks {#backlinks}
 
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})
--   [Use agents as content editors]({{< relref "use_agents_as_content_editors.md" >}})
