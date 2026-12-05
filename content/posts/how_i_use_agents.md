@@ -2,7 +2,7 @@
 title = "How I use agents"
 author = ["Cash Prokop-Weaver"]
 date = 2023-10-20T09:30:00-07:00
-lastmod = 2026-12-04T14:35:00-08:00
+lastmod = 2026-12-04T21:20:00-08:00
 draft = false
 slug = "7cea1ff0-b920-4927-a0f5-8047aff0b777"
 +++
@@ -24,16 +24,16 @@ I separate my durable [writing style guide]({{< relref "writing_style_guide.md" 
 
 ## Scheduled and background workflows {#scheduled-and-background-workflows}
 
-Interactive chat is only half of how I use agents. I also run scheduled background workflows --- a mix of local `systemd` user timers on my workstation and remote prompts that deliver updates to chat or email --- to catch slow-burn drift without polling dashboards by hand{{< sidenote >}}Where plain code suffices, I wrap the agent in a deterministic host script that owns locking, auth checks, output validation, and email delivery, leaving the model strictly read-only.{{< /sidenote >}}.
+Interactive chat is only part of how I use agents. I also run scheduled background workflows --- a mix of local `systemd` user timers on my workstation and remote prompts that deliver updates to chat or email{{< sidenote >}}Where plain code suffices, I wrap the agent in a deterministic host script that owns locking, auth checks, output validation, and email delivery, leaving the model strictly read-only.{{< /sidenote >}} --- which direct agents to:
 
-Most stay silent unless something clears a high bar, and external writes wait for my approval or stay capped:
-
--   Weekly engineering mentorship digests read my past week's code reviews, issue tracker updates, design docs, calendar, and messages to flag craft or alignment habits (skipping praise and sending a "nothing worth flagging" heartbeat on clean weeks).
--   Weekly prompt retrospectives audit recent session logs and background runs, filing a capped batch of diagnostic tickets when skills or workflows repeatedly misfire.
--   Monday triage runs check my open assigned tickets against live code reviews and stage per-project status updates as approval cards rather than editing issues directly.
--   Daily safety-net checks watch for meetings missing an agenda, upcoming team milestones or out-of-office handoffs, unanswered direct asks, and calendar collisions (like a 1:1 with someone who just posted out sick).
--   Periodic hygiene jobs check owned docs for staleness (drafting unmailed update patches), audit email filters against inbox drift, refresh a local SQLite project cache every 15 minutes for Emacs, and sweep background agent runs for stuck or failed tasks.
--   Operational monitors fill the gaps: low model-quota alerts, location-aware group food-order notices (muted when working from home or out of office), and a semiannual reminder after Daylight Saving Time changes to keep UTC schedules aligned with local time.
+-   Look over the week's code reviews, issue tracker updates, docs, calendar, and chat, and nudge me toward some senior software engineer habits and behaviors
+-   Review my agent transcripts from the last week at a meta level, note common failures, confusion, friction, and more, and synthesize a report with suggestions for improvements and new features
+-   Check all issues assigned to me to ensure I don't forget any of them and that I post weekly updates (and generate the first draft for me)
+-   Remind me when internal documentation which I own is out-of-date
+-   Ensure all meetings have an agenda, and draft one if it's missing
+-   Remind me about upcoming team out-of-offices, birthdays, and events
+-   Audit my email and the way I interact with it to suggest new filters
+-   Alert me when I'm at ~10% of token quota so I can wrap things up (agents are automatically notified as well)
 
 
 ## Future ideas {#future-ideas}

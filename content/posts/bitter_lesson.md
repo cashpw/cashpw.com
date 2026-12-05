@@ -1,13 +1,13 @@
 +++
-title = "The bitter lesson"
+title = "Bitter lesson"
 author = ["Cash Prokop-Weaver"]
 date = 2026-12-04T11:10:00-08:00
-lastmod = 2026-12-04T11:10:00-08:00
+lastmod = 2026-12-04T16:40:00-08:00
 draft = false
 slug = "05e1dde6-99f5-41f8-91f4-fac77aeef229"
 +++
 
-General methods that scale with compute consistently beat hand-built domain rules over time (<a href="#citeproc_bib_item_1">Sutton 2019</a>). Baking human intuition into a system gives an early lift, then locks in a ceiling once search and learning catch up.
+The "bitter lesson" is: general methods that scale with compute consistently beat hand-built domain rules over time (<a href="#citeproc_bib_item_1">Sutton 2019</a>). Baking human intuition into a system gives an early lift, then locks in a ceiling once search and learning catch up.
 
 The same pattern applies to AI agent harnesses (<a href="#citeproc_bib_item_2">Zeng et al. 2026</a>). Heavy scaffolding (long rigid prompts, specialized tool wrappers, and forced compaction thresholds) helps weaker models today, then bottlenecks stronger ones compared to a minimal shell with self-managed memory and a resource budget.
 

@@ -2,12 +2,12 @@
 title = "Triage (Project management)"
 author = ["Cash Prokop-Weaver"]
 date = 2024-12-18T18:48:00-08:00
-lastmod = 2026-12-03T09:07:00-08:00
+lastmod = 2026-12-04T21:20:00-08:00
 draft = false
 slug = "f2055fb5-68f0-4609-ad21-6eae4bee1d0d"
 +++
 
-The goal of triage is to decide whether or not to put our, or our team's, time and effort to solving this particular problem. We want to learn just enough in order to make a go/no-go decision. All answers should be documented for future reference:
+The goal of triage is to decide whether or not to put our, or our team's, time and effort into solving this particular problem. We want to learn just enough in order to make a go/no-go decision. All answers should be documented for future reference:
 
 1.  What's the problem?
 
@@ -48,5 +48,5 @@ Then, depending on the answers:
 -   Rewards
     -   What are the upsides to solving the problem?
 -   The game
-    -   Who are 1-3 others who (1) understand and (2) can speak to the importance of the problem and (3) my/our importance in landing a solution?
+    -   Who are 1-3 others who (1) understand the problem and can speak to (2) its importance and (3) my/our importance in landing a solution?
         -   The opinion of these individuals should "matter". That is, ideally they're one or two promotion levels above you.

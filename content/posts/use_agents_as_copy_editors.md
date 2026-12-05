@@ -2,7 +2,7 @@
 title = "Use agents as copy editors"
 author = ["Cash Prokop-Weaver"]
 date = 2026-12-03T15:20:00-08:00
-lastmod = 2026-12-04T11:37:00-08:00
+lastmod = 2026-12-04T21:20:00-08:00
 draft = false
 slug = "db7951bb-1893-4ff1-99ce-bd9c0d03e703"
 +++
@@ -23,7 +23,7 @@ Part of my [agent editing workflow]({{< relref "edit_writing_with_agents.md" >}}
 
 Copy-edit this draft against my writing style guide without flattening my voice.
 
-1.  Typos, tangled clauses, grammar, missing words, unclear pronouns, etc. first without rewriting my argument
+1.  Fix typos, tangled clauses, grammar, missing words, unclear pronouns, etc. first without rewriting my argument
 2.  Verify every linked phrase stays grammatical and continues to make sense if the hyperlink, parenthetical, footnote, etc. vanishes
 
 </div>

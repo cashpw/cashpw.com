@@ -2,7 +2,7 @@
 title = "Personal website"
 author = ["Cash Prokop-Weaver"]
 date = 2025-11-22T11:22:00-08:00
-lastmod = 2026-12-04T13:32:00-08:00
+lastmod = 2026-12-04T21:20:00-08:00
 tags = ["project"]
 draft = false
 slug = "21336625-aab6-421f-98c8-988538fc0846"
@@ -10,7 +10,7 @@ slug = "21336625-aab6-421f-98c8-988538fc0846"
 
 I thought I'd write a little bit about this blog for anyone curious as well as for my future{{< sidenote >}}So I can remember what I've done, and why.{{< /sidenote >}} and present{{< sidenote >}}[Write to think]({{< relref "writing_to_think.md" >}}){{< /sidenote >}} selves.
 
-The purpose of this blog --- of me publishing any of these notes, which would otherwise still be written, but for my eyes only --- is primarily from my benefit: knowing (hoping) that others will read what I've written encourages me to write better and to [think]({{< relref "writing_to_think.md" >}}) critically. It's good, to some [extent]({{< relref "hide_private_links_on_blog.md" >}}), to build something in public. I hope these notes can be of some use to the reader.
+The purpose of this blog --- of me publishing any of these notes, which would otherwise still be written, but for my eyes only --- is primarily for my benefit: knowing (hoping) that others will read what I've written encourages me to write better and to [think]({{< relref "writing_to_think.md" >}}) critically. It's good, to some [extent]({{< relref "hide_private_links_on_blog.md" >}}), to build something in public. I hope these notes can be of some use to the reader.
 
 This is at least the second time I've started a blog. I've been [writing notes]({{< relref "how_i_write_notes.md" >}}) for a few years now, with myself as the [sole audience]({{< relref "matuschak_andy_write_notes_for_yourself_by_default_disregarding_audience.md" >}}). I'd previously set up `notes.cashpw.com` to publish the entire set in the style of [Andy Matuschak]({{< relref "andy_matuschak.md" >}}) but abandoned it because I found I was censoring myself while writing notes. Now, however, each note is [private by default]({{< relref "notes_should_be_private_by_default.md" >}}) and this gives me cover to work out nuanced, budding, or incomplete thoughts.
 
@@ -19,7 +19,7 @@ I've opted to publish under my own control because I like tinkering and want to 
 
 ## Theme {#theme}
 
-I've chosen to use a theme based on [tufte-css](https://github.com/edwardtufte/tufte-css) and loikein's{{< sidenote >}}And [slashformotion](https://github.com/slashformotion/hugo-tufte) and [shawnohare](https://github.com/shawnohare/hugo-tufte) before them.{{< /sidenote >}} [Hugo theme implementation](https://github.com/loikein/hugo-tufte). I discovered through tufte-style websites{{< sidenote >}}[lawler.io](http://lawler.io), [gwern.net](https://gwern.net){{< /sidenote >}}, [discussions on hacker news](https://hn.algolia.com/?dateRange=all&page=0&prefix=true&query=tufte-css&sort=byPopularity&type=story). Lines are ~75 characters wide{{< sidenote >}}"[...] line lengths fall between 45 and 75 characters per line (cpl), though the ideal is 66 cpl (including letters and spaces)." (<a href="#citeproc_bib_item_1">“Line Length” 2025</a>){{< /sidenote >}} and there's copious white space.
+I've chosen to use a theme based on [tufte-css](https://github.com/edwardtufte/tufte-css) and loikein's{{< sidenote >}}And [slashformotion](https://github.com/slashformotion/hugo-tufte) and [shawnohare](https://github.com/shawnohare/hugo-tufte) before them.{{< /sidenote >}} [Hugo theme implementation](https://github.com/loikein/hugo-tufte). I discovered it through tufte-style websites{{< sidenote >}}[lawler.io](http://lawler.io), [gwern.net](https://gwern.net){{< /sidenote >}} and [discussions on hacker news](https://hn.algolia.com/?dateRange=all&page=0&prefix=true&query=tufte-css&sort=byPopularity&type=story). Lines are ~75 characters wide{{< sidenote >}}"[...] line lengths fall between 45 and 75 characters per line (cpl), though the ideal is 66 cpl (including letters and spaces)." (<a href="#citeproc_bib_item_1">“Line Length” 2025</a>){{< /sidenote >}} and there's copious white space.
 
 
 ## Features {#features}
@@ -27,7 +27,7 @@ I've chosen to use a theme based on [tufte-css](https://github.com/edwardtufte/t
 
 ### Sidenotes {#sidenotes}
 
-I enjoy the `sidenote` feature{{< sidenote >}}Further discussion on [scottstuff.net](https://scottstuff.net/posts/2024/12/17/more-notes-on-notes/) and [gwern.net](https://gwern.net/sidenote#sn1){{< /sidenote >}} of this theme for non-essential tidbits and extras. I publish each blog post from an `org-mode` note using `ox-hugo`. Neither of these support `sidenote` by default. However, `org-mode` does support [footnotes](https://orgmode.org/manual/Creating-Footnotes.html), so I{{< sidenote >}}Gemini 3.0 flash and edited by me{{< /sidenote >}} wrote the following to convert footnotes to `sidenote` shortcodes.
+I enjoy the `sidenote` feature{{< sidenote >}}Further discussion on [scottstuff.net](https://scottstuff.net/posts/2024/12/17/more-notes-on-notes/) and [gwern.net](https://gwern.net/sidenote#sn1){{< /sidenote >}} of this theme for non-essential tidbits and extras. I publish each blog post from an `org-mode` note using `ox-hugo`. Neither of these supports `sidenote` by default. However, `org-mode` does support [footnotes](https://orgmode.org/manual/Creating-Footnotes.html), so I{{< sidenote >}}Gemini 3.0 flash and edited by me{{< /sidenote >}} wrote the following to convert footnotes to `sidenote` shortcodes.
 
 Footnotes are transcoded inline into Hugo `sidenote` shortcodes by the derived `'cashpw-hugo` backend in `lisp/cashpw-blog.el`, while `cashpw-blog--inner-template` suppresses the bottom footnote section:
 

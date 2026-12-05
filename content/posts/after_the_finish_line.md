@@ -2,7 +2,7 @@
 title = "The last 10%"
 author = ["Cash Prokop-Weaver"]
 date = 2023-12-04T07:57:00-08:00
-lastmod = 2026-12-03T09:07:00-08:00
+lastmod = 2026-12-04T21:20:00-08:00
 draft = false
 slug = "d83ff790-f983-4581-a5dd-f5d27be45893"
 +++
@@ -16,8 +16,8 @@ Inspiration, and line items, taken from (<a href="#citeproc_bib_item_1">Henley n
 
 [Write to solve problems at scale]({{< relref "writing_scales.md" >}}).
 
--   Write outward-facing documentation (e.g. From the perspective of someone trying to use/integrate/etc the project)
--   Write inward-facing documentation (e.g. From the perspective of someone trying to maintain/improve/extend/fix the project)
+-   Write outward-facing documentation (e.g. from the perspective of someone trying to use/integrate/etc the project)
+-   Write inward-facing documentation (e.g. from the perspective of someone trying to maintain/improve/extend/fix the project)
 -   Write on the things you learned by going through the project (e.g. project management, interpersonal relationships, internal politics, processes, programming, etc). You don't have to publish/broadcast these --- they can just be for you.
 -   "Sketch out a next-steps document, even if you have no plans to continue, that explains what you would do next and why" (<a href="#citeproc_bib_item_1">Henley n.d.</a>)
     -   Could anything be rewritten or extracted into a library, service, pure function, etc?
