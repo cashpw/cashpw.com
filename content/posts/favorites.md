@@ -12,6 +12,7 @@ Some of my favorite things.
 
 ## Backlinks {#backlinks}
 
+-   [Attention economy]({{< relref "attention_capital_theory.md" >}})
 -   [Smart guy productivity pitfalls]({{< relref "smart_guy_productivity_pitfalls.md" >}})
 -   [Spaced repetition]({{< relref "spaced_repetition.md" >}})
 -   [The first lesson]({{< relref "the_first_lesson.md" >}})

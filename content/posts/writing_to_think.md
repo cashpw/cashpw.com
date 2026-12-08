@@ -14,3 +14,4 @@ Writing forces vague intuitions into concrete sentences, which is why it's often
 
 -   [How I use agents]({{< relref "how_i_use_agents.md" >}})
 -   [Personal website]({{< relref "proj--blog.md" >}})
+-   [Write for your audience]({{< relref "write_for_your_audience.md" >}})

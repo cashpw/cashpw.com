@@ -24,4 +24,5 @@ Plain language gets your point across with the fewest unfamiliar words and the s
 
 ## Backlinks {#backlinks}
 
+-   [Separate writing for humans and agents]({{< relref "separate_writing_for_humans_and_agents.md" >}})
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

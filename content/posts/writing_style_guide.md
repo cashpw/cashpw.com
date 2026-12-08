@@ -2,7 +2,7 @@
 title = "Style guide: Writing"
 author = ["Cash Prokop-Weaver"]
 date = 2022-02-05T13:12:00-08:00
-lastmod = 2026-12-04T12:17:00-08:00
+lastmod = 2026-12-07T15:31:00-08:00
 draft = false
 slug = "05911fff-a79b-4462-bf6d-a3cec4e1c9f2"
 +++
@@ -12,7 +12,7 @@ A style guide for how I prefer to write in general and, specifically, in these [
 
 ## Prose {#prose}
 
-I aim for clear, unpretentious communication. That means writing in [plain language]({{< relref "use_plain_language.md" >}}), opening with the [bottom line up front]({{< relref "bottom_line_up_front.md" >}}), being [explicit]({{< relref "be_explicit.md" >}}), and making the piece [useful]({{< relref "HowWriteUsefully.md" >}}) without timid [qualifying language]({{< relref "avoid_qualifying_language.md" >}}). I [use serial commas]({{< relref "use_serial_commas.md" >}}) where they keep sentences clear, [structure my writing]({{< relref "structure_your_writing.md" >}}) with prose, lists, and tables in their proper places, and use sentence case rather than title case in headings and titles.
+I aim for clear, unpretentious communication tailored to [its audience]({{< relref "write_for_your_audience.md" >}}). That means writing in [plain language]({{< relref "use_plain_language.md" >}}), opening with the [bottom line up front]({{< relref "bottom_line_up_front.md" >}}), being [explicit]({{< relref "be_explicit.md" >}}), and making the piece [useful]({{< relref "HowWriteUsefully.md" >}}) without timid [qualifying language]({{< relref "avoid_qualifying_language.md" >}}). I [use serial commas]({{< relref "use_serial_commas.md" >}}) where they keep sentences clear, [structure my writing]({{< relref "structure_your_writing.md" >}}) with prose, lists, and tables in their proper places, and use sentence case rather than title case in headings and titles.
 
 
 ### Registers {#registers}
@@ -168,3 +168,4 @@ Backlinks are the backbone of a powerful [zettelkasten]({{< relref "Zettelkasten
 -   [Use agents as content editors]({{< relref "use_agents_as_content_editors.md" >}})
 -   [Use agents as copy editors]({{< relref "use_agents_as_copy_editors.md" >}})
 -   [Use agents to simplify writing]({{< relref "use_agents_to_simplify_writing.md" >}})
+-   [Write for your audience]({{< relref "write_for_your_audience.md" >}})

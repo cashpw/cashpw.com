@@ -74,3 +74,4 @@ Additionally, for Graham, a useful essay is one which says things as simply as p
 
 -   [Avoid qualifying language]({{< relref "avoid_qualifying_language.md" >}})
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})
+-   [Write for your audience]({{< relref "write_for_your_audience.md" >}})

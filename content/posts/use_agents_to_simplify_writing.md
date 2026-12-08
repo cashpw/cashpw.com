@@ -39,5 +39,6 @@ Read this draft cold against my writing style guide and make strictly subtractiv
 
 ## Backlinks {#backlinks}
 
+-   [Agents are biased toward adding]({{< relref "agents_are_biased_toward_adding.md" >}})
 -   [Edit writing with agents]({{< relref "edit_writing_with_agents.md" >}})
 -   [Use agents as content editors]({{< relref "use_agents_as_content_editors.md" >}})

@@ -18,3 +18,4 @@ I prefer notes in my [personal knowledge management]({{< relref "personal_knowle
 -   [How I write notes]({{< relref "how_i_write_notes.md" >}})
 -   [Personal website]({{< relref "proj--blog.md" >}})
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})
+-   [Write for your audience]({{< relref "write_for_your_audience.md" >}})

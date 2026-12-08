@@ -36,3 +36,8 @@ A non-exhaustive list of characteristics of the 'right thing':
 <div class="csl-bib-body">
   <div class="csl-entry"><a id="citeproc_bib_item_1"></a>Altman, Sam. 2018. “Productivity.” Sam Altman. April 10, 2018. <a href="https://blog.samaltman.com/productivity">https://blog.samaltman.com/productivity</a>.</div>
 </div>
+
+
+## Backlinks {#backlinks}
+
+-   [Build software with agents]({{< relref "build_software_with_agents.md" >}})

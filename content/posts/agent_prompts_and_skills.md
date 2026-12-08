@@ -2,7 +2,7 @@
 title = "Agent prompts and skills"
 author = ["Cash Prokop-Weaver"]
 date = 2025-12-31T13:02:00-08:00
-lastmod = 2026-12-04T21:20:00-08:00
+lastmod = 2026-12-07T15:31:00-08:00
 draft = false
 slug = "1cef849d-6b85-445d-bc22-178f5f1458de"
 +++
@@ -22,7 +22,7 @@ Dumping every preference into one giant system prompt wastes tokens and dilutes 
 -   Modular [rules](https://github.com/cashpw/dotfiles/tree/main/config/ai/rules) separate always-on taste ([coding judgment](https://github.com/cashpw/dotfiles/blob/main/config/ai/rules/programming.md) and core writing style) from domain guides (Go, C++, Python, architecture, concurrency, working memory{{< sidenote >}}Note that working memory is likely to be subsumed by the [bitter lesson]({{< relref "bitter_lesson.md" >}}) in time.{{< /sidenote >}}) that load on demand.
 -   Reusable [skills](https://github.com/cashpw/dotfiles/tree/main/config/ai/skills) --- backed by shared [prompts](https://github.com/cashpw/dotfiles/tree/main/config/ai/prompts) and [document templates](https://github.com/cashpw/dotfiles/tree/main/config/ai/doc-templates) --- handle multi-step workflows through progressive disclosure: lean trigger descriptions in frontmatter, a short workflow spine in the body, and deep rubrics in reference files.
 
-Personal taste stays in public dotfiles, while machine- or work-specific wiring plugs in through local overlay directories. Headless background runs exclude interactive rules (like timers and mid-session checkpoints) so environments don't bleed into each other.
+Personal-safe prompts, rules, skills, and templates live canonically in public dotfiles ([`config/ai/`](https://github.com/cashpw/dotfiles/tree/main/config/ai)), written generically and modularly so the vast majority stay there. Machine- or work-specific rules live in thin overlays outside dotfiles synced one-way from that core, while headless background runs exclude interactive rules (like timers and mid-session checkpoints). These notes stay semantically separate: they hold durable essays, rationale, personal/blog mechanics, and live prose exemplars, linking out to dotfiles instead of duplicating executable prompts or tangling `.org` files outward.
 
 
 ## Concrete contrasts over abstract rules {#concrete-contrasts-over-abstract-rules}
@@ -31,7 +31,7 @@ Abstract slogans ("write clean code", "avoid premature abstraction") invite comp
 
 -   Cue-to-move triggers pair smells with actions in my [coding rules](https://github.com/cashpw/dotfiles/blob/main/config/ai/prompts/programming.md): a single-implementation wrapper stays concrete; branch tests drowning in mocks split a pure core from a thin I/O shell; comments warning about call order become ready-to-use objects with scope-bound cleanup.
 -   Evolution scars condense multi-year API and schema lessons in [API and data exemplars](https://github.com/cashpw/dotfiles/blob/main/config/ai/rules/api-and-data-exemplars.md) into two-line chains (temptation, failure mode, move), like how treating zero as absent breaks merges or how monolithic version enums block independent rollbacks.
--   Short before-and-after pairs anchor taste in code and prose, from small consumer interfaces in my [Go rules](https://github.com/cashpw/dotfiles/blob/main/config/ai/rules/go.md) to claim-first rewrites in my writing guide.
+-   Short before-and-after pairs anchor taste in code and prose, from small consumer interfaces in my [Go rules](https://github.com/cashpw/dotfiles/blob/main/config/ai/rules/go.md) to claim-first rewrites in my writing guide. Prefer plain ASCII `Bad:` / `Good:` labeled pairs (no bolding or emoji) for sentence or multi-line contrasts, and reserve compact tables (short 1-line cells, &lt;= 80 columns) strictly for small phrase or cut swaps.
 
 
 ## Meta-prompt guidelines {#meta-prompt-guidelines}
@@ -51,15 +51,25 @@ Silence-first rules matter even more outside interactive chat: my scheduled [eng
 
 ## Audiences and mediums {#audiences-and-mediums}
 
-My [writing guides](https://github.com/cashpw/dotfiles/tree/main/config/ai/prompts/writing) split by audience (peers, agents, management, clients) and medium:
+My [writing guides](https://github.com/cashpw/dotfiles/tree/main/config/ai/prompts/writing) split by [audience]({{< relref "write_for_your_audience.md" >}}) (peers, non-technical stakeholders, leadership, and agents) and medium, [separating writing for humans and agents]({{< relref "separate_writing_for_humans_and_agents.md" >}}):
 
 -   Design docs (short 1-2 pagers and longer documents)
 -   Evergreen team docs
--   Chat and email
--   Executive/Management-focused updates
--   Agent specs
+-   External team chat
+-   Non-technical and leadership updates
+-   1:1 status updates
+-   Agent specs and instructions
+
+
+## Tracking changes {#tracking-changes}
+
+I keep my workflow notes and rules in version control and explain _why_ something changed in the commit message instead of stuffing history into the files themselves. When what I actually do drifts away from what's written down, it's a useful prompt to decide whether the new habit is better (and worth recording) or just drift to clean up.
+
+One newer habit I'm trying to stick to: whenever I add a gate, review pass, or hook, write down which model generation I was using and what weakness it was meant to cover, so it's easier to re-test and delete later once a better model lands.
 
 
 ## Backlinks {#backlinks}
 
+-   [Build software with agents]({{< relref "build_software_with_agents.md" >}})
 -   [How I use agents]({{< relref "how_i_use_agents.md" >}})
+-   [Protect human attention when using agents]({{< relref "protect_human_attention_when_using_agents.md" >}})

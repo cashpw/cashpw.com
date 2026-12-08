@@ -2,7 +2,7 @@
 title = "How I use agents"
 author = ["Cash Prokop-Weaver"]
 date = 2023-10-20T09:30:00-07:00
-lastmod = 2026-12-04T21:20:00-08:00
+lastmod = 2026-12-07T15:40:00-08:00
 draft = false
 slug = "7cea1ff0-b920-4927-a0f5-8047aff0b777"
 +++
@@ -15,6 +15,11 @@ My usage splits across four buckets:
 -   Draft prose and personal notes inside Emacs, using agents as a [fuzzy search]({{< relref "use_llms_as_a_fuzzy_search.md" >}}) tool and sounding board (for naming tip-of-the-tongue ideas or uncovering unknown unknowns).
 -   [Edit writing with agents]({{< relref "edit_writing_with_agents.md" >}}) when preparing drafts to publish{{< sidenote >}}Most notes stay [private by default]({{< relref "notes_should_be_private_by_default.md" >}}) and skip agent editing.{{< /sidenote >}}.
 -   Run scheduled background workflows to catch drift across projects, documentation, and my agent harness.
+
+
+## Software engineering workflow {#software-engineering-workflow}
+
+When I [build software with agents]({{< relref "build_software_with_agents.md" >}}), agents handle most of the implementation while I focus on picking the right problem and solution, scaling how much gets written down to match the stage of the work, and [protecting human attention]({{< relref "protect_human_attention_when_using_agents.md" >}}) before anything goes out to teammates.
 
 
 ## Editorial workflow {#editorial-workflow}
@@ -54,5 +59,7 @@ Interactive chat is only part of how I use agents. I also run scheduled backgrou
 ## Backlinks {#backlinks}
 
 -   [Agent prompts and skills]({{< relref "agent_prompts_and_skills.md" >}})
+-   [Build software with agents]({{< relref "build_software_with_agents.md" >}})
 -   [Edit writing with agents]({{< relref "edit_writing_with_agents.md" >}})
+-   [Protect human attention when using agents]({{< relref "protect_human_attention_when_using_agents.md" >}})
 -   [Style guide: Writing]({{< relref "writing_style_guide.md" >}})

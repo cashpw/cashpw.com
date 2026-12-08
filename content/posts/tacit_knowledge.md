@@ -23,6 +23,7 @@ slug = "d636dfa7-428d-457c-8db6-15fa61e03bef"
 
 ## Backlinks {#backlinks}
 
+-   [Build software with agents]({{< relref "build_software_with_agents.md" >}})
 -   [Cedric Chin | Expertise Is 'Just' Pattern Matching]({{< relref "chinExpertiseJustPatternMatching2020.md" >}})
 -   [Design document]({{< relref "design_document.md" >}})
 -   [Explicit knowledge]({{< relref "explicit_knowledge.md" >}})
